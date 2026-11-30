@@ -1,0 +1,164 @@
+{
+  "id": "2026-11-30-1256",
+  "fecha": "2026-11-30",
+  "hora": "12:56",
+  "momento": "cierre",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "A media rueda del lunes Wall Street sube un poco más tras su mejor semana desde abril de 2025: S&P 500 +0,33%, Dow +0,21% y Nasdaq +0,55% (datos intradía, todavía no es el cierre).",
+    "Las acciones de inteligencia artificial y chips lideran: Anthropic sube 7% y Micron 7,1%, mientras Nvidia cae cerca de 1,5% antes de que Jensen Huang declare ante el Congreso por chips que habrían llegado a China.",
+    "Morgan Stanley sacó a Nvidia como su acción favorita de semiconductores y puso a Broadcom en su lugar.",
+    "Aun con el rebote, el S&P 500 va camino a su peor noviembre desde 2008 (venía −3,73% en el mes antes de hoy).",
+    "El mercado da casi por hecha una suba de tasas de la Fed el 9 de diciembre; el bono a 10 años está cerca de 4,94% y el viernes llega el informe de empleo."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.321,36", "cambio": "+0,33%", "cambioPct": 0.33 },
+    { "nombre": "Dow Jones", "valor": "50.879,67", "cambio": "+0,21%", "cambioPct": 0.21 },
+    { "nombre": "Nasdaq", "valor": "24.263,35", "cambio": "+0,55%", "cambioPct": 0.55 },
+    { "nombre": "Bono 10 años", "valor": "4,94%", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "83,73", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "104,2", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street extiende el rebote, pero noviembre igual sería el peor desde 2008",
+      "resumen": "Los tres índices suben a media rueda, empujados por tecnología, después de la mejor semana del S&P 500 desde abril de 2025. El S&P 500 sigue unos 6% por debajo de su máximo de principios de octubre y entró a la última rueda del mes con una baja de 3,73% en noviembre.",
+      "afecta": ["S&P 500", "Nasdaq", "Dow Jones"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "El S&P 500 iba camino a su primera racha de dos subas seguidas en tres semanas, según AP.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html" },
+        { "nombre": "AP", "url": "https://www.local10.com/business/2026/11/30/rising-tech-stocks-help-wall-street-trim-its-big-loss-for-november/" },
+        { "nombre": "TheStreet", "url": "https://pro.thestreet.com/stock-market-today/2026-11-30#update-wp:34547" }
+      ]
+    },
+    {
+      "titulo": "Jensen Huang declara ante el Congreso por chips de Nvidia que habrían llegado a China",
+      "resumen": "El CEO de Nvidia tiene una entrevista a puertas cerradas con tres comités de la Cámara de Representantes el martes 1 y una audiencia pública en el Comité Bancario del Senado el jueves 3. Los legisladores investigan si chips avanzados esquivaron los controles de exportación; además, S&P Global Ratings revisa la calificación de Nvidia por temas de gobierno corporativo.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Nvidia caía 1,49% a 148,25 dólares en la rueda regular, contra 150,49 del viernes, y se quedaba afuera del rally de chips.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/11/63697676/nvidia-stock-edges-lower-ahead-of-jensen-huangs-congressional-hearings" }
+      ]
+    },
+    {
+      "titulo": "Morgan Stanley cambia a Nvidia por Broadcom como su acción favorita de chips",
+      "resumen": "El analista Joseph Moore nombró a Broadcom su 'Top Pick' de semiconductores y sacó a Nvidia de ese lugar tras los problemas recientes en su conducción, aunque mantiene la recomendación positiva para ambas. El banco destaca que Broadcom tiene poca exposición a los riesgos de China.",
+      "afecta": ["Broadcom", "Nvidia", "Semiconductores"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Broadcom lideraba las subas del sector de chips a la mañana, según Yahoo Finance.",
+      "fuentes": [
+        { "nombre": "Investing.com", "url": "https://in.investing.com/news/stock-market-news/morgan-stanley-just-picked-this-ai-chip-stock-over-nvidia-as-its-new-top-pick-5729859" },
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/broadcom-replaces-nvidia-as-morgan-stanleys-top-chip-pick-sees-61-7-upside" }
+      ]
+    },
+    {
+      "titulo": "Anthropic y Micron encabezan las subas de inteligencia artificial",
+      "resumen": "Anthropic, que debutó en la bolsa este mes, sube 7%, y Micron, que fabrica memorias para computadoras, avanza 7,1%. Son las acciones que más empujan al Nasdaq en la rueda.",
+      "afecta": ["Anthropic", "Micron", "Tecnología", "Semiconductores"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "La tecnología fue el sector que más ayudó a recortar la pérdida mensual de Wall Street.",
+      "fuentes": [
+        { "nombre": "AP", "url": "https://www.local10.com/business/2026/11/30/rising-tech-stocks-help-wall-street-trim-its-big-loss-for-november/" }
+      ]
+    },
+    {
+      "titulo": "El mercado da casi por hecha una suba de tasas de la Fed en diciembre",
+      "resumen": "Los operadores ven más de 90% de chances de una suba de 0,25 puntos en la reunión del 8 y 9 de diciembre, la última del año y con proyecciones nuevas. El informe de empleo del viernes es el último gran dato antes de la decisión.",
+      "afecta": ["Financiero", "Bonos", "Dólar"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Kitco relaciona la firmeza del rendimiento a 10 años (cerca de 4,93%-4,94%) y del dólar con esa expectativa de suba.",
+      "fuentes": [
+        { "nombre": "Rapunzl", "url": "https://rapunzl.com/blog/market-briefing-2026-11-30" },
+        { "nombre": "Kitco", "url": "https://kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist" }
+      ]
+    },
+    {
+      "titulo": "Dólar firme, bono cerca de 4,94% y petróleo alrededor de 84 dólares",
+      "resumen": "El índice dólar se fortalece hacia 104,2 y el WTI cotiza cerca de 83,73 dólares por barril (Brent de febrero, 91,33). El oro cae debajo de 3.650 dólares por las expectativas de una Fed más dura.",
+      "afecta": ["Energía", "Dólar", "Oro"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Un dólar más fuerte presiona al oro y a la plata, según Kitco.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "https://kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist" }
+      ]
+    },
+    {
+      "titulo": "Semana cargada: ISM, empleo y resultados de Salesforce y Marvell",
+      "resumen": "El martes sale el ISM manufacturero y la encuesta de vacantes JOLTS; el jueves, el ISM de servicios (esperan 55,1 desde 54,5). El viernes llega el empleo de noviembre, con un consenso de FactSet de unos 87.500 puestos y desempleo de 4,1%.",
+      "afecta": ["Software", "Semiconductores", "Mercado en general"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Empleo",
+      "volatilidad": true,
+      "impacto": "Las fuentes ven al informe de empleo como la prueba principal para el rebote del S&P 500.",
+      "fuentes": [
+        { "nombre": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021" },
+        { "nombre": "Seeking Alpha", "url": "https://seekingalpha.com/article/4817952-salesforce-broadcom-set-to-report-earnings-as-markets-await-jobs-report" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Yahoo Finance da al mediodía S&P 500 +0,33%, Dow +0,21% y Nasdaq +0,55%; Rapunzl habla de S&P +0,5%, Dow +0,3% y Nasdaq +0,9% (son cortes de distintos momentos de la rueda).",
+    "Sobre el bono a 10 años: un resumen lo pone en 4,939% con suba de 8 puntos básicos; Kitco dice que bajaba levemente hacia 4,93% a la mañana.",
+    "Fecha de resultados de Broadcom: una fuente dice 10 de diciembre y otras 9 de diciembre (el día de la Fed)."
+  ],
+  "sectores": [
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Las acciones ligadas a inteligencia artificial, como Anthropic, lideran el rebote." },
+    { "sector": "Semiconductores", "tono": "mixto", "porque": "Micron y Broadcom suben fuerte, pero Nvidia cae antes de las audiencias en el Congreso." },
+    { "sector": "Financiero", "tono": "neutral", "porque": "El mercado descuenta una suba de tasas de la Fed el 9 de diciembre." },
+    { "sector": "Energía", "tono": "neutral", "porque": "El WTI se mantiene cerca de 84 dólares sin grandes cambios reportados." }
+  ],
+  "riesgoHoy": "Nvidia y el resto de los chips expuestos a China son lo más sensible por las audiencias de Huang del martes y jueves; además, los bonos y las acciones de crecimiento quedan pendientes del empleo del viernes y de la suba de tasas que se espera de la Fed.",
+  "proximos": [
+    "Martes 1/12: ISM manufacturero y JOLTS; Huang ante tres comités de la Cámara (a puertas cerradas); resultados de Marvell.",
+    "Miércoles 2/12: resultados de Salesforce (después del cierre).",
+    "Jueves 3/12: ISM de servicios; audiencia pública de Huang en el Comité Bancario del Senado.",
+    "Viernes 4/12: informe de empleo de noviembre (consenso cerca de 87.500 puestos, desempleo 4,1%).",
+    "8 y 9/12: reunión de la Fed con proyecciones nuevas; resultados de Broadcom el 9 o 10/12.",
+    "17/12: resultados de Micron."
+  ],
+  "video": {
+    "gancho": { "voz": "Noviembre viene siendo el peor mes para la bolsa desde 2008. Pero mirá hoy.", "pantalla": "Peor noviembre desde 2008", "numero": "−3,73%" },
+    "datos": [
+      { "voz": "Las acciones de inteligencia artificial siguen rebotando: Anthropic sube siete por ciento y Micron, que hace memorias, siete coma uno.", "pantalla": "La IA tira para arriba", "numero": "+7,1%", "signo": 1 },
+      { "voz": "Nvidia, en cambio, baja. Su jefe declara esta semana en el Congreso por chips que habrían llegado a China.", "pantalla": "Nvidia, bajo la lupa", "numero": "−1,49%", "signo": -1 },
+      { "voz": "Y el mercado ya da casi por hecho que la Fed sube las tasas el 9 de diciembre. Eso encarece créditos y préstamos.", "pantalla": "Fed: suba casi segura", "numero": "90%", "signo": -1 }
+    ],
+    "cierre": { "voz": "Mañana te cuento cómo terminó el mes. Seguime para no perdértelo." }
+  }
+}
