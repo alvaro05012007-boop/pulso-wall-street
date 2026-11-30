@@ -1,0 +1,176 @@
+{
+  "id": "2026-11-30-1731",
+  "fecha": "2026-11-30",
+  "hora": "17:31",
+  "momento": "cierre",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "Wall Street cerró noviembre con una suba liderada por tecnología: Nasdaq +1,45%, S&P 500 +0,65% y Dow +0,10%.",
+    "Igual fue un mal mes: según CNBC, el Nasdaq perdió 3,8% en noviembre, el S&P 500 3,1% y el Dow 1,8%.",
+    "Anthropic subió fuerte (entre 10% y 16% según la fuente), Summit Therapeutics casi 80% por un ensayo contra el cáncer de pulmón, y las de ciberseguridad saltaron (Palo Alto +11%); el software cayó.",
+    "El mercado da casi por hecha una suba de tasas de la Fed el 9 de diciembre; el dólar tocó su máximo en 20 meses y el petróleo cerró un noviembre con caída de casi 21%.",
+    "Esta semana: Jensen Huang (Nvidia) ante el Congreso el martes y jueves, y el informe de empleo el viernes."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.344,73", "cambio": "+0,65%", "cambioPct": 0.65 },
+    { "nombre": "Dow Jones", "valor": "50.823,73", "cambio": "+0,10%", "cambioPct": 0.10 },
+    { "nombre": "Nasdaq", "valor": "24.479,21", "cambio": "+1,45%", "cambioPct": 1.45 },
+    { "nombre": "Bono 10 años", "valor": "4,92%", "cambio": "-0,013 pp", "cambioPct": -0.26 },
+    { "nombre": "Petróleo WTI", "valor": "82,73", "cambio": "-0,42%", "cambioPct": -0.42 },
+    { "nombre": "Dólar (DXY)", "valor": "104,3", "cambio": "+0,2%", "cambioPct": 0.2 }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street cierra noviembre en alza, pero con un mes negativo",
+      "resumen": "El Nasdaq subió 1,45%, el S&P 500 0,65% y el Dow 0,10%, con la tecnología al frente. Aun así, en el mes el Nasdaq perdió 3,8%, el S&P 500 3,1% y el Dow 1,8%; el Nasdaq suma dos meses seguidos en baja.",
+      "afecta": ["S&P 500", "Nasdaq", "Dow Jones"],
+      "tono": "positivo",
+      "hora": "16:16",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "El índice de miedo VIX bajó 8,8% a 21,72, según Vista Partners.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    },
+    {
+      "titulo": "Anthropic se dispara y el software cae por sus anuncios",
+      "resumen": "Anthropic volvió a superar los 100 dólares por primera vez desde su debut del 19 de noviembre. Su CEO, Dario Amodei, publicó cinco principios para una posible ley de IA, dijo que el entrenamiento de su próximo modelo se demora hasta enero y que reemplazará herramientas de software externas por propias, lo que golpeó a Salesforce, ServiceNow, Adobe, Workday e Intuit.",
+      "afecta": ["Anthropic", "Software", "Tecnología"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Anthropic subió entre 10% y casi 16% según la fuente, mientras las de software cerraron en baja.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    },
+    {
+      "titulo": "La Fed subiría las tasas el 9 de diciembre, según el mercado",
+      "resumen": "Los operadores dan prácticamente por descontada una suba de 0,25 puntos en la reunión del 8 y 9 de diciembre. CIBC dice que está 'prácticamente descontada' y Raymond James cree que no pasará de 0,25; Michael Wilson, de Morgan Stanley, opina que la Fed ajustará menos de lo que se teme.",
+      "afecta": ["Financiero", "Bonos", "Dólar"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "El dólar tocó su máximo en 20 meses, según FXStreet, mientras el oro retrocedió desde 3.700 dólares.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "FXStreet", "url": "https://www.fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831" }
+      ]
+    },
+    {
+      "titulo": "Jensen Huang, de Nvidia, enfrenta audiencias en el Congreso esta semana",
+      "resumen": "El CEO de Nvidia tiene una reunión a puertas cerradas con tres comités de la Cámara el martes y una audiencia pública en el Comité Bancario del Senado el jueves. Los legisladores investigan riesgos de seguridad nacional y si chips avanzados esquivaron los controles de exportación; Nvidia amplió sus programas de control y rastreo de chips.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Nvidia terminó entre plana y +1% después de arrancar en baja; CIBC advirtió que la comparecencia puede ser tensa.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    },
+    {
+      "titulo": "Saltan las acciones de ciberseguridad",
+      "resumen": "Palo Alto Networks subió cerca de 11%, CrowdStrike y Okta alrededor de 7%, y Cloudflare y Zscaler también avanzaron fuerte. CNBC lo atribuye a preocupaciones por las capacidades de la IA; Vista Partners, a rumores no comprobados de que la IA avanzada podría amenazar el cifrado común.",
+      "afecta": ["Palo Alto Networks", "CrowdStrike", "Software"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "El ETF de ciberseguridad BUG subía 4% a media rueda, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    },
+    {
+      "titulo": "Summit Therapeutics sube casi 80% por un ensayo contra el cáncer de pulmón",
+      "resumen": "Su droga ivonescimab con quimioterapia superó a Keytruda con quimioterapia en un ensayo de fase III, con 4 meses más de tiempo sin avance de la enfermedad. La supervivencia general solo mostró una tendencia favorable.",
+      "afecta": ["Summit Therapeutics", "Salud"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción subió cerca de 80% en la rueda, según Vista Partners.",
+      "fuentes": [
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    },
+    {
+      "titulo": "Tesla y SpaceX suben por versiones de una fusión",
+      "resumen": "Según el Wall Street Journal, Tesla y SpaceX estarían cerca de fusionarse pagando con acciones. Además, CLSA mejoró su recomendación sobre Tesla.",
+      "afecta": ["Tesla", "SpaceX", "Consumo"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Las dos acciones subieron más de 3%, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "El petróleo cierra su peor mes desde marzo de 2020",
+      "resumen": "El crudo estadounidense terminó noviembre con una caída de casi 21% y el Brent de más de 18%. La OPEP postergó su decisión de producción hasta junio de 2027, con Irak evaluando una pausa o salida del grupo.",
+      "afecta": ["Energía"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "El WTI cerró cerca de 82,73 dólares, con baja de 0,42% en el día, según Vista Partners.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" },
+        { "nombre": "Vista Partners", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Anthropic: CNBC dice que subió casi 16%; Vista Partners, alrededor de 10%.",
+    "Nvidia: CNBC dice que cerró +1%; Vista Partners, cerca de plana.",
+    "Bono a 10 años: Vista Partners lo da en 4,92% con baja de 1,3 puntos básicos; FXStreet y otro reporte hablan de subas hasta 4,97%-4,98% durante el día.",
+    "Petróleo: Reuters y CNBC tenían al WTI en alza a la mañana (83,73-84,32 dólares); Vista Partners da cierre en 82,73 con baja de 0,42%.",
+    "Ciberseguridad: CNBC lo atribuye a preocupaciones por la IA y la demora del modelo de Anthropic; Vista Partners, a rumores sobre la IA y el cifrado.",
+    "Empleo del viernes: el consenso de Dow Jones es 86.000 puestos; Vista Partners habla de unos 80.000."
+  ],
+  "sectores": [
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Anthropic y las acciones de IA lideraron la suba del Nasdaq." },
+    { "sector": "Semiconductores", "tono": "positivo", "porque": "Micron, Broadcom y Marvell subieron fuerte; Nvidia quedó plana antes de las audiencias." },
+    { "sector": "Software", "tono": "mixto", "porque": "Ciberseguridad saltó, pero Salesforce, ServiceNow y Adobe cayeron por los dichos de Amodei." },
+    { "sector": "Salud", "tono": "positivo", "porque": "Summit Therapeutics casi 80% arriba por su ensayo de fase III." },
+    { "sector": "Energía", "tono": "negativo", "porque": "El petróleo cerró el peor mes desde marzo de 2020 y la OPEP postergó decisiones." },
+    { "sector": "Financiero", "tono": "neutral", "porque": "El mercado descuenta una suba de tasas de la Fed el 9 de diciembre." }
+  ],
+  "riesgoHoy": "Nvidia y los chips expuestos a China quedan sensibles por las audiencias de Huang del martes y jueves; el software, por los planes de Anthropic, y los bonos y acciones de crecimiento, por el empleo del viernes y la suba de tasas esperada.",
+  "proximos": [
+    "Martes 1/12: ISM manufacturero y JOLTS; Huang ante tres comités de la Cámara; resultados de Marvell.",
+    "Miércoles 2/12: resultados de Salesforce.",
+    "Jueves 3/12: ISM de servicios; audiencia pública de Huang en el Senado.",
+    "Viernes 4/12: informe de empleo de noviembre (consenso cerca de 86.000 puestos).",
+    "Domingo 6/12: NYSE y Nasdaq empiezan a operar 23 horas por día.",
+    "8 y 9/12: reunión de la Fed; resultados de Broadcom."
+  ]
+}
