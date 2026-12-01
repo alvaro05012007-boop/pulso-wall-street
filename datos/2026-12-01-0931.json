@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-01-0931",
+  "fecha": "2026-12-01",
+  "hora": "09:31",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Los futuros de Wall Street suben antes de la apertura: según CNBC, S&P 500 +0,6%, Nasdaq-100 +0,8% y Dow +0,2%, con compras en chips e IA después de un noviembre malo.",
+    "Nvidia sube casi 4% antes de la audiencia a puertas cerradas de Jensen Huang en la Cámara de Representantes, que investiga los controles de exportación de chips.",
+    "La tasa del bono a 10 años vuelve a pasar el 5% (5,008%) y el mercado espera una suba de tasas de la Fed de 0,25 puntos la semana que viene.",
+    "El petróleo sube cerca de 1,9% (WTI 83,94 dólares) por ataques de los hutíes en Arabia Saudita y contra barcos en el estrecho de Ormuz.",
+    "Hoy salen el ISM manufacturero y el JOLTS de vacantes; después del cierre presentan resultados Marvell, Okta y MongoDB."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.344,73", "cambio": "+0,6% (futuros)", "cambioPct": 0.6 },
+    { "nombre": "Dow Jones", "valor": "50.823,73", "cambio": "+0,2% (futuros)", "cambioPct": 0.2 },
+    { "nombre": "Nasdaq", "valor": "24.479,21", "cambio": "+0,8% (futuros Nasdaq-100)", "cambioPct": 0.8 },
+    { "nombre": "Bono 10 años", "valor": "5,008%", "cambio": "+0,08 pp", "cambioPct": 1.7 },
+    { "nombre": "Petróleo WTI", "valor": "83,94", "cambio": "+1,87%", "cambioPct": 1.87 },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Los futuros suben tras un noviembre negativo",
+      "resumen": "Los futuros del S&P 500 suben 0,6%, los del Nasdaq-100 0,8% y los del Dow 0,2%, según CNBC a las 8:30. Los inversores vuelven a comprar chips y acciones de IA después de un mes en que el sector tecnológico perdió casi 10%; el S&P 500 encadenó tres meses en baja.",
+      "afecta": ["S&P 500", "Nasdaq", "Tecnología"],
+      "tono": "positivo",
+      "hora": "08:30",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "AMD sube 3%, Micron 2% y Meta casi 1% antes de la apertura, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html" }
+      ]
+    },
+    {
+      "titulo": "Jensen Huang declara hoy a puertas cerradas ante el Congreso",
+      "resumen": "El CEO de Nvidia se presenta hoy ante el Comité de Asuntos Exteriores de la Cámara y el jueves en una audiencia pública, por seguridad nacional y exportaciones de chips, tras un supuesto caso de espionaje chino. Nvidia crea un puesto de jefe de cumplimiento para controles de exportación y, según Semafor, Trump planteó que el gobierno tome una participación en la empresa.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Nvidia sube casi 4% antes de la apertura, también por el lanzamiento de sus modelos abiertos Nemotron 4; Ian Pollick, de CIBC, duda que Huang tenga una recepción cálida.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html" }
+      ]
+    },
+    {
+      "titulo": "El bono a 10 años vuelve a pasar el 5% y se espera suba de tasas",
+      "resumen": "La tasa del Tesoro a 10 años sube más de 8 puntos básicos a 5,008%, por encima del 5% por primera vez desde el 20 de noviembre. El mercado espera que la Fed suba las tasas 0,25 puntos la semana que viene; CME FedWatch da cerca de 5% de chance a una suba de 0,50.",
+      "afecta": ["Financiero", "Bonos", "Inmobiliario"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "El dólar se mantiene cerca de su máximo desde marzo de 2025 y cerró en noviembre su mejor mes desde julio de 2025, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "El petróleo sube por ataques en Arabia Saudita y Ormuz",
+      "resumen": "El WTI sube 1,87% a 83,94 dólares y el Brent 1,88% a 92,14. Los hutíes atacaron infraestructura energética saudí, la coalición saudí dice haber interceptado misiles y drones dirigidos a Riad, y al menos tres barcos fueron atacados en el estrecho de Ormuz el fin de semana.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "Según Reuters (vía Yahoo), los ataques compensan por ahora las preocupaciones por exceso de oferta.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html" }
+      ]
+    },
+    {
+      "titulo": "Bloom Energy salta por un acuerdo con SpaceX",
+      "resumen": "Según Bloomberg, SpaceX usará los sistemas de Bloom Energy para alimentar un centro de supercómputo en su base de Texas.",
+      "afecta": ["Bloom Energy", "Energía limpia"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción sube casi 9% antes de la apertura, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "Robinhood sube por planes de operar acciones los fines de semana",
+      "resumen": "Según el Wall Street Journal, Robinhood empezará a ofrecer operaciones con acciones y ETF los fines de semana desde enero.",
+      "afecta": ["Robinhood", "Financiero"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción sube 7% antes de la apertura, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "China restringe la exportación de robots humanoides",
+      "resumen": "El Ministerio de Comercio y la Aduana de China exigirán licencia desde el 29 de diciembre para exportar robots grandes (de 80 kg o más con batería, o 65 kg sin ella) y su tecnología.",
+      "afecta": ["Industria", "Unitree", "UBTech"],
+      "tono": "negativo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "Unitree cayó más de 8% y UBTech más de 3% en Asia, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "La inflación de la zona euro baja más de lo esperado",
+      "resumen": "La inflación de noviembre en la zona euro fue 3,7% (4% en octubre), por debajo del 3,9% que esperaba la encuesta de Reuters; la subyacente bajó a 2,4%. Aun así, el mercado descuenta casi por completo una suba de 0,25 del BCE este mes.",
+      "afecta": ["Europa", "Financiero"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Inflación",
+      "volatilidad": false,
+      "impacto": "El Stoxx 600 abrió con suba de 0,6%, según CNBC.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Futuros: CNBC (8:30) da S&P 500 +0,6% y Nasdaq-100 +0,8%; Yahoo Finance (7:48) da S&P 500 +0,7% y Nasdaq-100 +1%; otro reporte que levantó la nota de Yahoo habla de S&P +0,3% y Nasdaq-100 +0,2%.",
+    "Bono a 10 años: CNBC lo da en 5,008% con suba de 8 puntos básicos; la cotización de la página de Yahoo mostraba 4,923% sin cambios (probablemente desactualizada)."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "positivo", "porque": "Nvidia, AMD y Micron suben antes de la apertura, aunque Huang enfrenta al Congreso." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Rebote de las acciones de IA después de perder casi 10% en noviembre." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El petróleo sube por los ataques en Arabia Saudita y Ormuz." },
+    { "sector": "Energía limpia", "tono": "positivo", "porque": "Bloom Energy salta por el acuerdo con SpaceX." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Robinhood sube, pero la tasa a 10 años pasó el 5% antes de la suba de la Fed." },
+    { "sector": "Industria", "tono": "negativo", "porque": "China restringe la exportación de robots humanoides." }
+  ],
+  "riesgoHoy": "Nvidia y los chips quedan expuestos a lo que salga de la audiencia de Huang; las acciones de crecimiento y el sector inmobiliario, a la tasa del bono por encima del 5% y a los datos ISM y JOLTS de hoy.",
+  "proximos": [
+    "Martes 1/12: ISM manufacturero de noviembre (consenso 54,9) y JOLTS de octubre (esperado 7,33 millones); Huang ante la Cámara; resultados de Marvell, Okta y MongoDB después del cierre.",
+    "Miércoles 2/12: resultados de Salesforce.",
+    "Jueves 3/12: ISM de servicios; audiencia pública de Huang.",
+    "Viernes 4/12: informe de empleo de noviembre.",
+    "8 y 9/12: reunión de la Fed (se espera suba de 0,25); resultados de Broadcom."
+  ]
+}
