@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-02-1730",
+  "fecha": "2026-12-02",
+  "hora": "17:30",
+  "momento": "cierre",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Wall Street cerró mixto: el Dow subió 0,63% (séptima suba seguida), el S&P 500 quedó casi plano (-0,04%) y el Nasdaq bajó 0,45% porque la plata salió de la tecnología hacia sectores defensivos.",
+    "Nvidia cayó alrededor de 2% a 3% después de que legisladores dijeran que Jensen Huang admitió que algunos de sus chips terminaron desviados a China; el índice de semiconductores bajó más de 2%.",
+    "Salesforce superó lo esperado en el trimestre, pero su previsión para el próximo quedó corta y su acción caía cerca de 10% después del cierre.",
+    "El bono a 10 años sigue arriba del 5% (5,08%) y el mercado da cerca de 90% de chances a que la Fed suba las tasas 0,25 puntos el 9 de diciembre.",
+    "El petróleo WTI subió a 87,43 dólares por los ataques a petroleros en el estrecho de Ormuz; el empleo privado (ADP) sumó 76.000 puestos, apenas menos de lo esperado."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.401,26", "cambio": "-0,04%", "cambioPct": -0.04 },
+    { "nombre": "Dow Jones", "valor": "51.257,32", "cambio": "+0,63%", "cambioPct": 0.63 },
+    { "nombre": "Nasdaq", "valor": "24.689,01", "cambio": "-0,45%", "cambioPct": -0.45 },
+    { "nombre": "Bono 10 años", "valor": "5,08%", "cambio": "+0,02 pp", "cambioPct": 0.44 },
+    { "nombre": "Petróleo WTI", "valor": "87,43", "cambio": "+1,18%", "cambioPct": 1.18 },
+    { "nombre": "Dólar (DXY)", "valor": "104,79", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Nvidia cae tras el testimonio de Huang sobre chips desviados a China",
+      "resumen": "Según legisladores de los dos partidos, Jensen Huang admitió bajo juramento, en una declaración a puertas cerradas de unas 11 horas, que algunos chips de Nvidia fueron desviados a China. No se publicó la transcripción y Nvidia sostiene que cumplió con todas las leyes de control de exportaciones. Según Bloomberg, el Departamento de Justicia le mandó citaciones como testigo, no como acusada; el jueves Huang declara en público ante el Senado.",
+      "afecta": ["Nvidia", "Semiconductores", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Nvidia llegó a caer casi 5% en el día y terminó perdiendo entre 2,3% y 3%; el índice de semiconductores SOX bajó más de 2% y Nvidia perdió unos 120.000 millones de dólares de valor, según Yahoo Finance.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html" },
+        { "nombre": "Fortune", "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html" }
+      ]
+    },
+    {
+      "titulo": "Cierre mixto: rotación de tecnología a sectores defensivos",
+      "resumen": "El Dow subió por séptima rueda seguida, empujado por acciones defensivas y financieras, mientras el Nasdaq cortó una racha de tres subas por la caída de los chips. Salud fue el sector más fuerte, seguido por energía y consumo básico; tecnología fue el más flojo.",
+      "afecta": ["Mercado en general", "Tecnología", "Salud"],
+      "tono": "mixto",
+      "hora": "16:20",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Dow +322 puntos (+0,63%), S&P 500 -3 puntos y Nasdaq -111 puntos; el índice de miedo VIX cerró en su nivel más bajo desde el 11 de noviembre.",
+      "fuentes": [
+        { "nombre": "Proactive Investors", "url": "https://www.proactiveinvestors.com/companies/news/1102788/markets-live-european-shares-edge-higher-as-us-futures-fall-on-fed-rate-concerns-1102788.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html" },
+        { "nombre": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/" }
+      ]
+    },
+    {
+      "titulo": "Salesforce supera lo esperado pero cae cerca de 10% por su previsión",
+      "resumen": "Salesforce ganó 4,14 dólares por acción ajustados (se esperaban unos 3,44) con ingresos de 11.630 millones, 13% más que hace un año. Pero para el próximo trimestre prevé ganar entre 3,39 y 3,41 dólares por acción, debajo de los 3,55 esperados, e ingresos también debajo de lo estimado.",
+      "afecta": ["Salesforce", "Software"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "La acción caía entre 10% y 11,5% después del cierre, desde 192,14 dólares.",
+      "fuentes": [
+        { "nombre": "Investing.com", "url": "https://ca.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-4991522" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat" }
+      ]
+    },
+    {
+      "titulo": "El bono a 10 años sigue arriba del 5% y crecen las apuestas a una suba de la Fed",
+      "resumen": "Los rendimientos del Tesoro siguieron subiendo por datos fuertes de manufactura y ofertas de empleo. Los futuros dan cerca de 90% de chances a una suba de 0,25 puntos en la reunión del 8 y 9 de diciembre, y las chances de una suba de 0,50 llegaron a 11,1%. El dólar está cerca de su nivel más alto en 21 meses.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "El 10 años subió 0,02 puntos a 5,08% y el DXY rondaba 104,8.",
+      "fuentes": [
+        { "nombre": "investingLive", "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher" },
+        { "nombre": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606320" }
+      ]
+    },
+    {
+      "titulo": "El petróleo sube por ataques a petroleros en Ormuz",
+      "resumen": "El petróleo extendió la suba del martes después de que la Guardia Revolucionaria de Irán dijera que tres petroleros chocaron con minas al salir del estrecho de Ormuz. El oro también subió con fuerza, hacia los 3.700 dólares.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El WTI subió 1,18% a 87,43 dólares y el oro 1,5%; energía fue de los sectores más fuertes.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html" },
+        { "nombre": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued" }
+      ]
+    },
+    {
+      "titulo": "El empleo privado (ADP) suma 76.000 puestos, apenas menos de lo esperado",
+      "resumen": "Las empresas privadas agregaron 76.000 empleos en noviembre, contra 80.000 esperados, y octubre se corrigió a la baja a 67.000. El informe oficial de empleo sale el viernes.",
+      "afecta": ["Mercado en general"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empleo",
+      "volatilidad": true,
+      "impacto": "El dato casi no movió al mercado, según investingLive.",
+      "fuentes": [
+        { "nombre": "investingLive", "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher" },
+        { "nombre": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued" }
+      ]
+    },
+    {
+      "titulo": "Software y chips golpeados por resultados: MongoDB, Okta y Marvell caen; GitLab sube",
+      "resumen": "MongoDB, Okta y Marvell cayeron fuerte tras sus resultados o previsiones, y NetApp también bajó. GitLab, en cambio, saltó tras superar lo esperado y subir su previsión anual.",
+      "afecta": ["MongoDB", "Okta", "Marvell", "GitLab", "NetApp", "Software", "Semiconductores"],
+      "tono": "negativo",
+      "hora": "14:35",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": false,
+      "impacto": "A las 14:35: GitLab +11%, MongoDB -17%, NetApp -9%, Okta -6% y Marvell -6%.",
+      "fuentes": [
+        { "nombre": "Proactive Investors", "url": "https://www.proactiveinvestors.com/companies/news/1102788/markets-live-european-shares-edge-higher-as-us-futures-fall-on-fed-rate-concerns-1102788.html" },
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "Salud lidera: Lilly, Moderna y Amgen suben",
+      "resumen": "Salud fue el sector más fuerte del día. Eli Lilly sumó unos 33.000 millones de dólares de valor y Moderna estuvo entre las que más subieron del S&P 500. Ford, en cambio, cayó más de 3% por un retiro de vehículos.",
+      "afecta": ["Eli Lilly", "Moderna", "Amgen", "Ford", "Salud"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "Moderna subía cerca de 5% y Charles River Laboratories 5,3%, según Chartmill.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html" },
+        { "nombre": "Chartmill", "url": "https://www.chartmill.com/news/DASH/Chartmill-59413-SP-500-Top-Movers-Todays-US-Session-Gainers-and-Losers" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Cierre del Dow: Proactive y Yahoo dan 51.257 (+0,63%); Business Upturn (15:55) da 51.297,80 (+0,71%), y también un S&P 500 en 7.408,63 (+0,06%) y un Nasdaq en 24.725,96 (-0,30%). Se usaron los de Proactive/Yahoo por ser posteriores al cierre.",
+    "Caída de Nvidia: Yahoo Finance dice 2,3% en el texto y 3,04% en su tabla de cotizaciones; Proactive mostraba -3,5% a la apertura.",
+    "Caída de Salesforce después del cierre: Benzinga dice 11,52% (170,20 dólares); FourWeekMBA dice 10,2% (172,57 dólares)."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia y Marvell cayeron por el testimonio sobre chips a China y los resultados; el SOX bajó más de 2%." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "Fue el sector más flojo del S&P 500; Nvidia y Alphabet perdieron más de 200.000 millones de valor entre las dos." },
+    { "sector": "Software", "tono": "negativo", "porque": "MongoDB y Okta cayeron fuerte y Salesforce se hundía después del cierre, aunque GitLab subió." },
+    { "sector": "Salud", "tono": "positivo", "porque": "Fue el sector que más subió, con Lilly, Moderna y Amgen en alza." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El petróleo subió por los ataques a petroleros en Ormuz." },
+    { "sector": "Financiero", "tono": "positivo", "porque": "Las financieras ayudaron a la séptima suba seguida del Dow." },
+    { "sector": "Consumo", "tono": "mixto", "porque": "Consumo básico subió como refugio, pero Ford cayó por un retiro de vehículos." }
+  ],
+  "riesgoHoy": "Según las noticias, el mayor riesgo está en semiconductores y software (investigación sobre chips en China, audiencia de Huang el jueves y la caída de Salesforce después del cierre) y en todo lo sensible a tasas, con el bono a 10 años arriba del 5% y una suba de la Fed casi descontada. Ormuz sigue sumando riesgo para transporte.",
+  "proximos": [
+    "Jueves 3/12: audiencia pública de Jensen Huang en el Comité Bancario del Senado; ISM de servicios; reacción a los resultados de Salesforce, Snowflake, C3.ai y Five Below.",
+    "Viernes 4/12: informe oficial de empleo de noviembre (se esperan unos 90.000 a 93.000 puestos); Rocket Companies entra al S&P 500.",
+    "8 y 9/12: reunión de la Fed (el mercado da cerca de 90% de chances a una suba de 0,25 puntos); resultados de Broadcom."
+  ]
+}
