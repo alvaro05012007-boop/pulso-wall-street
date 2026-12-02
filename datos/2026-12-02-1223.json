@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-02-1223",
+  "fecha": "2026-12-02",
+  "hora": "12:23",
+  "momento": "cierre",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Wall Street va mixto a media mañana: el Dow sube cerca de 0,7%, el S&P 500 está casi plano y el Nasdaq cae alrededor de 0,7%, con los chips devolviendo parte de la suba de las últimas semanas.",
+    "Murió Warren Buffett a los 96 años; las acciones de Berkshire Hathaway casi no se movieron (bajaron menos de 1% antes de la apertura).",
+    "Nvidia cae entre 2% y 4% después de que legisladores dijeran que Jensen Huang admitió que algunos de sus chips terminaron desviados a China; el jueves declara en público ante el Senado.",
+    "El empleo privado (ADP) sumó 76.000 puestos en noviembre, un poco menos de lo esperado; el bono a 10 años sigue arriba del 5% (5,07%) y el mercado da casi 90% de chances a una suba de tasas de la Fed la semana que viene.",
+    "El petróleo WTI sube a 87,23 dólares por ataques con minas a petroleros en el estrecho de Ormuz; Marvell, Okta y MongoDB caen fuerte tras sus resultados y hoy presenta Salesforce."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.401,24", "cambio": "-0,04%", "cambioPct": -0.04 },
+    { "nombre": "Dow Jones", "valor": "51.305,50", "cambio": "+0,73%", "cambioPct": 0.73 },
+    { "nombre": "Nasdaq", "valor": "24.624,45", "cambio": "-0,71%", "cambioPct": -0.71 },
+    { "nombre": "Bono 10 años", "valor": "5,07%", "cambio": "+0,02 pp", "cambioPct": 0.36 },
+    { "nombre": "Petróleo WTI", "valor": "87,23", "cambio": "+0,95%", "cambioPct": 0.95 },
+    { "nombre": "Dólar (DXY)", "valor": "104,75", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Nvidia cae tras el testimonio de Jensen Huang sobre chips desviados a China",
+      "resumen": "Después de unas 11 a 12 horas de declaración a puertas cerradas ante comités de la Cámara de Representantes, legisladores dijeron que Huang admitió que algunos chips de Nvidia fueron desviados a China. Según Yahoo Finance, la empresa recibió citaciones del Departamento de Justicia en investigaciones de contrabando de chips, como testigo y no como acusada. Hoy declara el abogado general de Nvidia y el jueves Huang va a una audiencia pública en el Comité Bancario del Senado.",
+      "afecta": ["Nvidia", "Semiconductores", "Tecnología"],
+      "tono": "negativo",
+      "hora": "09:37",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Nvidia caía más de 1,5% según CNBC y hasta 4,16% según StockTitan a las 10:01, y la tecnología era el sector más flojo del S&P 500.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html" },
+        { "nombre": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026" }
+      ]
+    },
+    {
+      "titulo": "Murió Warren Buffett a los 96 años",
+      "resumen": "Berkshire Hathaway anunció el martes, después del cierre, que su presidente emérito murió en paz. Sus acciones pasan a sus tres hijos para repartirlas de a poco, y el resto va a cuatro fundaciones a más tardar el 31 de diciembre de 2034. Su fortuna se calcula en unos 156.000 a 160.000 millones de dólares.",
+      "afecta": ["Berkshire Hathaway", "Financiero"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Las acciones clase B de Berkshire bajaban cerca de 0,7% antes de la apertura (569,61 dólares, según Forbes) y después quedaron casi planas.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html" },
+        { "nombre": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/" },
+        { "nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death" }
+      ]
+    },
+    {
+      "titulo": "El empleo privado (ADP) suma 76.000 puestos, algo menos de lo esperado",
+      "resumen": "Las empresas privadas agregaron 76.000 empleos en noviembre, contra 80.000 esperados, y octubre se corrigió a la baja de 86.000 a 67.000. ADP lo describió como un ritmo de crecimiento sólido, dentro de una tendencia de pocas contrataciones y pocos despidos. El informe oficial de empleo sale el viernes y se esperan unos 90.000 a 93.000 puestos.",
+      "afecta": ["Mercado en general"],
+      "tono": "mixto",
+      "hora": "08:58",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empleo",
+      "volatilidad": true,
+      "impacto": "El bono a 10 años casi no se movió (5,048% contra 5,046% antes del dato) y el dólar quedó estable, según Reuters.",
+      "fuentes": [
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-increase-moderately-in-november-adp-says-5061634" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html" }
+      ]
+    },
+    {
+      "titulo": "Suben las apuestas a una suba de tasas de la Fed la semana que viene",
+      "resumen": "Los rendimientos de los bonos del Tesoro siguen subiendo y el 10 años está en 5,07%. Según CME FedWatch, las chances de una suba de 0,25 puntos en la reunión del 8 y 9 de diciembre están cerca del 90%, y algunos operadores ya apuestan a una suba de 0,50.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "El 10 años sube 0,02 puntos y el dólar se mantiene cerca de su nivel más alto en 21 meses.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html" }
+      ]
+    },
+    {
+      "titulo": "El petróleo sigue subiendo por minas contra petroleros en Ormuz",
+      "resumen": "Según Reuters, citado por Yahoo Finance, el petróleo extendió las ganancias después de saltar más de 4 dólares el martes. La marina de la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas al salir del estrecho de Ormuz, con explosiones e incendios.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El WTI sube 0,95% a 87,23 dólares; Exxon, Chevron y Range Resources suben.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance (cita a Reuters)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html" }
+      ]
+    },
+    {
+      "titulo": "Marvell y Astera Labs caen tras los resultados y comentarios de Marvell",
+      "resumen": "Marvell ganó 1,11 dólares por acción (se esperaba 1,09) con ingresos de 3.160 millones, en línea, y dio una previsión más fuerte para el trimestre. Aun así cae, en parte por dudas sobre su compra de Lumentum con acciones. Astera Labs se hunde porque el CEO de Marvell dijo que los grandes clientes pasaron a redes Ethernet y que ya no hay mercado para switches UALink dedicados.",
+      "afecta": ["Marvell", "Astera Labs", "Lumentum", "Semiconductores"],
+      "tono": "negativo",
+      "hora": "09:37",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": false,
+      "impacto": "Marvell caía 6,7% según CNBC y Astera Labs cerca de 10%.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus" }
+      ]
+    },
+    {
+      "titulo": "Software golpeado: Okta y MongoDB caen fuerte",
+      "resumen": "Okta superó lo esperado en el trimestre, pero su previsión de ganancia para el próximo (97 a 99 centavos) quedó debajo de los 1,03 dólares esperados. MongoDB caía más de 12% antes de la apertura después de sus resultados. Box y Asana, en cambio, suben tras superar estimaciones.",
+      "afecta": ["Okta", "MongoDB", "Box", "Asana", "Software"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": false,
+      "impacto": "Okta bajaba cerca de 8%, MongoDB alrededor de 15%, Box subía casi 4% y Asana 3%.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html" },
+        { "nombre": "Unusual Whales", "url": "https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02" }
+      ]
+    },
+    {
+      "titulo": "Salud lidera: Moderna, Amgen y Lilly suben",
+      "resumen": "Salud es el sector más fuerte del día. Moderna es la que más sube en el S&P 500 por su plan para crecer en tratamientos contra el cáncer, y Amgen sube después de que Wells Fargo mejorara su recomendación. Rocket Companies sube porque entra al S&P 500 el viernes, en lugar de Bio-Techne.",
+      "afecta": ["Moderna", "Amgen", "Eli Lilly", "Rocket Companies", "Salud"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "Amgen subía 1,8% y más de tres de cada cuatro acciones del S&P 500 estaban en alza, aunque el índice quedaba plano por la caída de las tecnológicas grandes.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html" },
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Yahoo Finance dice que Huang declaró casi 12 horas ante la Cámara; CNBC dice 11 horas.",
+    "Macy's: CNBC mostraba una baja de cerca de 2% temprano y Yahoo Finance cerca de 5% antes de la apertura, mientras que otra captura de Yahoo la muestra bajando 13,61% (puede ser por el momento de cada dato).",
+    "Sobre el peso de Buffett en Berkshire: una fuente habla de cerca del 30% del poder de voto y otra de un 37% de participación económica (FactSet)."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia, Marvell y Astera Labs caen por el testimonio sobre chips a China y los resultados de Marvell." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "Es el sector más flojo del S&P 500 por la caída de Nvidia y Alphabet." },
+    { "sector": "Software", "tono": "negativo", "porque": "Okta y MongoDB caen fuerte por sus previsiones, aunque Box y Asana suben." },
+    { "sector": "Salud", "tono": "positivo", "porque": "Es el sector que más sube, con Moderna, Amgen, Lilly y Merck en alza." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El petróleo sube por los ataques a petroleros en Ormuz y suben Exxon y Chevron." },
+    { "sector": "Financiero", "tono": "neutral", "porque": "Berkshire casi no se mueve tras la muerte de Buffett; las tasas altas siguen pesando." },
+    { "sector": "Consumo", "tono": "negativo", "porque": "Macy's cae tras sus resultados y bajan las acciones de casinos de Macao por menores ingresos del juego." }
+  ],
+  "riesgoHoy": "Según las noticias, el mayor riesgo está en semiconductores y tecnología grande por la investigación sobre chips en China, y en todo lo sensible a tasas (inmobiliario, empresas que dependen de crédito) con el bono a 10 años arriba del 5% y una suba de la Fed casi descontada. El petróleo agrega riesgo para transporte por la tensión en Ormuz.",
+  "proximos": [
+    "Miércoles 2/12, después del cierre: resultados de Salesforce, Snowflake, Five Below y AeroVironment.",
+    "Jueves 3/12: audiencia pública de Jensen Huang en el Comité Bancario del Senado; ISM de servicios.",
+    "Viernes 4/12: informe oficial de empleo de noviembre (se esperan unos 90.000 a 93.000 puestos); Rocket Companies entra al S&P 500.",
+    "8 y 9/12: reunión de la Fed (el mercado da cerca de 90% de chances a una suba de 0,25 puntos); resultados de Broadcom."
+  ]
+}
