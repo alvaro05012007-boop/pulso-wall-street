@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-04-1325",
+  "fecha": "2026-12-04",
+  "hora": "13:25",
+  "momento": "cierre",
+  "tonoGeneral": "negativo",
+  "enSegundos": [
+    "Wall Street cae a media rueda: el Nasdaq pierde cerca de 2,5% y el S&P 500 alrededor de 1,2%, mientras el Dow queda casi plano.",
+    "El golpe viene de la IA: según el Wall Street Journal, OpenAI terminó noviembre con ingresos anualizados de unos US$ 50.000 millones, casi 20% por debajo de su meta interna, y caen Nvidia, AMD, Broadcom, Oracle y CoreWeave.",
+    "Sorpresa en el empleo: EE.UU. perdió 6.000 puestos en noviembre cuando se esperaba una suba de 85.000 a 90.000; el desempleo bajó a 4,0% porque se achicó la fuerza laboral.",
+    "Tras el dato bajaron los rendimientos de los bonos (10 años cerca de 5,05%), el dólar y el petróleo (WTI cerca de US$ 82,7).",
+    "La Fed decide el 9 de diciembre y el mercado venía descontando una suba de tasas de 0,25 punto; tras el dato de empleo, los operadores recortaron esas apuestas."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.313,61", "cambio": "-1,25%", "cambioPct": -1.25 },
+    { "nombre": "Dow Jones", "valor": "51.129,69", "cambio": "casi plano", "cambioPct": null },
+    { "nombre": "Nasdaq", "valor": "sin dato", "cambio": "-2,48%", "cambioPct": -2.48 },
+    { "nombre": "Bono 10 años", "valor": "5,05%", "cambio": "-0,03 pp", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "US$ 82,74", "cambio": "-1,9%", "cambioPct": -1.9 },
+    { "nombre": "Dólar (DXY)", "valor": "104,70", "cambio": "-0,45% (tras el dato de empleo)", "cambioPct": -0.45 }
+  ],
+  "noticias": [
+    {
+      "titulo": "Los ingresos de OpenAI se estancan y arrastran a las acciones de IA",
+      "resumen": "El Wall Street Journal informó que OpenAI terminó noviembre con ingresos anualizados de unos US$ 50.000 millones, el mismo nivel que a fines de septiembre y casi 20% por debajo de su meta interna para el cuarto trimestre. La cifra es una proyección anualizada, no ingresos ya cobrados.",
+      "afecta": ["Nvidia", "AMD", "Broadcom", "Oracle", "CoreWeave", "Nebius", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": true,
+      "impacto": "Nvidia llegó a caer cerca de 6%, AMD alrededor de 6%, Broadcom 4,5%, Oracle casi 7% y CoreWeave y Nebius más de 7%; el Nasdaq es el índice más golpeado.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html" },
+        { "nombre": "Proactive Investors", "url": "https://www.proactiveinvestors.com/companies/news/1102992/openai-revenue-shortfall-rattles-nvidia-and-ai-chip-stocks-1102992.html" }
+      ]
+    },
+    {
+      "titulo": "EE.UU. perdió 6.000 empleos en noviembre",
+      "resumen": "El informe oficial de empleo mostró una caída de 6.000 puestos, contra una suba esperada de entre 85.000 y 90.000. Septiembre y octubre se revisaron a la baja en 78.000 puestos en total. El desempleo bajó a 4,0%, el nivel más bajo desde enero de 2025, porque se achicó la fuerza laboral.",
+      "afecta": ["Mercado en general", "Financiero", "Consumo", "Transporte"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empleo",
+      "volatilidad": true,
+      "impacto": "Sumaron empleo salud (+17.000) e industria manufacturera (+13.000); cayeron comercio minorista, transporte y finanzas. Tras el dato bajaron los rendimientos de los bonos y el dólar.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/articles/us-unexpectedly-lost-6-000-135508191.html" },
+        { "nombre": "Axios", "url": "https://www.axios.com/2026/12/04/jobs-november-federal-reserve-trump" }
+      ]
+    },
+    {
+      "titulo": "Bajan los rendimientos del Tesoro y se recortan apuestas a una suba de tasas",
+      "resumen": "Tras el dato de empleo, el bono a 10 años bajó unos 3 a 4 puntos básicos, a cerca de 5,05%, y el de 2 años cayó a alrededor de 4,82%. Según Bloomberg, los operadores recortaron sus apuestas sobre cuánto va a endurecer la Fed su política.",
+      "afecta": ["Financiero", "Inmobiliario", "Mercado en general"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Los rendimientos y el dólar retrocedieron después del informe de empleo.",
+      "fuentes": [
+        { "nombre": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets" },
+        { "nombre": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783" }
+      ]
+    },
+    {
+      "titulo": "La Fed se reúne el 9 de diciembre con una suba de tasas en el radar",
+      "resumen": "Antes del dato de empleo, los futuros descontaban cerca de 92,5% de probabilidad de una suba de 0,25 punto en la reunión de la Fed. Las fuentes no coinciden en cuánto cambia ese panorama el informe flojo de noviembre.",
+      "afecta": ["Mercado en general", "Financiero"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Según las fuentes, el informe de empleo complica las cuentas de la Fed pero no necesariamente frena la suba.",
+      "fuentes": [
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/us-loses-jobs-november-missing-140355709.html" }
+      ]
+    },
+    {
+      "titulo": "Trump vuelve a pedir tasas más bajas antes del dato de empleo",
+      "resumen": "Antes de la apertura, los futuros de Dow y S&P 500 caían mientras el presidente Trump reclamaba tasas de interés más bajas, en la previa del informe de empleo.",
+      "afecta": ["Mercado en general"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Los futuros abrieron mixtos; el reclamo no cambió la expectativa de suba de tasas que descontaba el mercado.",
+      "fuentes": [
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/equities/26/12/63862818/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-calls-for-lower-interest-rates-ahead-of-novembers-jobs-data-veev-ulta-docu-in-focus" }
+      ]
+    },
+    {
+      "titulo": "El petróleo baja casi 2%",
+      "resumen": "El WTI cotizaba cerca de US$ 82,74, con una caída de 1,9%, y el Brent rondaba los US$ 90,96, según datos de CNBC citados por la prensa.",
+      "afecta": ["Energía"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Baja de precios del crudo en la misma jornada en que caen los rendimientos de los bonos.",
+      "fuentes": [
+        { "nombre": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/" }
+      ]
+    },
+    {
+      "titulo": "El oro y la plata retroceden pese al empleo flojo",
+      "resumen": "Los metales preciosos bajaron después del dato de empleo, compensados por un dólar y unos rendimientos que siguen firmes en términos generales.",
+      "afecta": ["Materiales"],
+      "tono": "negativo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Oro y plata en baja durante la mañana de Nueva York.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Yahoo Finance mostraba al S&P 500 en -1,1%, al Nasdaq en -1,9% y al Dow en -0,2%; otro reporte daba S&P -1,25% y Nasdaq -2,48% (son lecturas de distintos momentos de la rueda, no cierres).",
+    "Las estimaciones previas al dato de empleo varían: unas fuentes hablan de 85.000 puestos esperados y otras de 86.000 o 90.000.",
+    "Una fuente ubica al bono a 10 años en 5,04%; Bloomberg y Reuters lo dan en 5,05%.",
+    "Unas fuentes dicen que el informe flojo no frena la suba de tasas de la Fed; otras, que agrega presión para que la considere."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia, AMD y Broadcom caen por las dudas sobre la demanda de IA tras el informe de OpenAI." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "Oracle, CoreWeave y Nebius bajan con fuerza; el Nasdaq es el índice más castigado." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "El empleo en finanzas cayó y bajan los rendimientos de los bonos ante una Fed que igual podría subir tasas." },
+    { "sector": "Energía", "tono": "negativo", "porque": "El WTI cae cerca de 1,9%." },
+    { "sector": "Salud", "tono": "positivo", "porque": "Fue uno de los sectores que sumó empleo en noviembre (+17.000)." },
+    { "sector": "Materiales", "tono": "negativo", "porque": "Oro y plata retroceden." }
+  ],
+  "riesgoHoy": "El mayor riesgo, según las noticias, está en semiconductores y empresas de infraestructura de IA por las dudas sobre los ingresos de OpenAI. A eso se suma la incertidumbre por la decisión de la Fed del 9 de diciembre.",
+  "proximos": [
+    "9 de diciembre: decisión de tasas de la Reserva Federal (el mercado descontaba una suba de 0,25 punto).",
+    "Próximas semanas: dato de inflación IPC de noviembre."
+  ]
+}
