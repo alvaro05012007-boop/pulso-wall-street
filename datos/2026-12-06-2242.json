@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-06-2242",
+  "fecha": "2026-12-06",
+  "hora": "22:42",
+  "momento": "cierre",
+  "tonoGeneral": "negativo",
+  "enSegundos": [
+    "Wall Street cerró el viernes en baja: el S&P 500 cayó 1,47% y el Nasdaq 2,37%, arrastrados por Nvidia y otras acciones de inteligencia artificial.",
+    "El informe de empleo de noviembre sorprendió para mal: la economía perdió 6.000 puestos cuando se esperaba una suba de unos 86.000, aunque el desempleo bajó a 4,0%.",
+    "El rendimiento del bono a 10 años bajó a alrededor de 5,01% después del dato de empleo.",
+    "Esta semana la Reserva Federal decide tasas el 9 de diciembre y el mercado descuenta casi por completo una suba de 0,25 punto.",
+    "El domingo a la noche los futuros arrancaron con señales mixtas, en el primer día del nuevo horario de operaciones de 23 horas."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.297,07", "cambio": "-1,47%", "cambioPct": -1.47 },
+    { "nombre": "Dow Jones", "valor": "50.760,79", "cambio": "-0,77%", "cambioPct": -0.77 },
+    { "nombre": "Nasdaq", "valor": "24.186,78", "cambio": "-2,37%", "cambioPct": -2.37 },
+    { "nombre": "Bono 10 años", "valor": "5,01%", "cambio": "bajó desde 5,07% tras el dato de empleo", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "US$ 83,15", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Nvidia y las acciones de IA hunden al Nasdaq y borran la ganancia semanal",
+      "resumen": "El viernes las acciones ligadas a la inteligencia artificial cayeron fuerte y arrastraron a los índices, aunque la mayoría de las acciones subió. Nvidia bajó entre 7% y 8% tras versiones de que podría demorar la presentación de su informe trimestral 10-Q ante la SEC. Se sumaron reportes de que OpenAI tendría dificultades para cumplir sus metas internas de ingresos.",
+      "afecta": ["Nvidia", "AMD", "Oracle", "OpenAI"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": true,
+      "impacto": "El Nasdaq cayó 2,37% y el S&P 500 1,47%, en el peor día en casi un mes según AP.",
+      "fuentes": [
+        { "nombre": "AP (vía Local10)", "url": "https://www.local10.com/business/2026/12/04/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/" },
+        { "nombre": "Dow Jones (vía Morningstar)", "url": "https://www.morningstar.com/news/dow-jones/202612047932/tech-slides-on-openai-revenue-doubts-tech-roundup" }
+      ]
+    },
+    {
+      "titulo": "Sorpresa negativa en el empleo: se perdieron 6.000 puestos en noviembre",
+      "resumen": "El informe oficial mostró una baja de 6.000 empleos cuando los economistas esperaban unos 86.000 nuevos. El desempleo bajó de 4,1% a 4,0%, pero sobre todo porque la fuerza laboral se achicó en 178.000 personas. Además se recortaron 78.000 empleos de septiembre y octubre.",
+      "afecta": ["Mercado en general", "Bonos del Tesoro"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empleo",
+      "volatilidad": true,
+      "impacto": "Los rendimientos de los bonos bajaron porque el dato calmó en parte el temor a más subas de tasas, aunque generó dudas sobre la salud de la economía.",
+      "fuentes": [
+        { "nombre": "Fox Business", "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026" },
+        { "nombre": "Stock Analysis", "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/" }
+      ]
+    },
+    {
+      "titulo": "La Fed decide el 9 de diciembre y se espera una suba de tasas",
+      "resumen": "En una encuesta, los 93 economistas consultados esperan que la Reserva Federal suba la tasa a 4,00%-4,25% el 9 de diciembre, y cerca del 60% prevé otra suba en el primer trimestre de 2027. El presidente de la Fed, Kevin Warsh, no se comprometió de antemano con una suba.",
+      "afecta": ["Financiero", "Mercado en general"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Los mercados de futuros asignaban alrededor de 95% de probabilidad a una suba de 0,25 punto en diciembre, según una de las fuentes.",
+      "fuentes": [
+        { "nombre": "Political.org", "url": "https://political.org/2026/12/02/fed-expected-to-raise-interest-rates-on-december-9-and-again-in-early-2027-economists-say/" },
+        { "nombre": "investingLive", "url": "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/" }
+      ]
+    },
+    {
+      "titulo": "Bonos: el rendimiento a 10 años baja a 5,01% después del dato de empleo",
+      "resumen": "El rendimiento del bono del Tesoro a 10 años bajó a 5,01% desde 5,07% justo antes del informe de empleo. El de 2 años cerró en 4,79% y el de 30 años cayó 5 centésimas, a 5,37%.",
+      "afecta": ["Bonos del Tesoro", "Inmobiliario"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Tasas de largo plazo algo más bajas tras el dato débil de empleo.",
+      "fuentes": [
+        { "nombre": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/516015" }
+      ]
+    },
+    {
+      "titulo": "Futuros mixtos el domingo, en el estreno del horario de 23 horas",
+      "resumen": "Los futuros de los índices reabrieron el domingo a la noche antes de una semana con la Fed como protagonista. Las fuentes no coinciden en la dirección: CNBC los mostró en baja y otro medio, casi planos. Desde este domingo las acciones de EE.UU. pasan a operar 23 horas por día, cinco días por semana.",
+      "afecta": ["Mercado en general"],
+      "tono": "mixto",
+      "hora": "20:54",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Según CNBC, los futuros del S&P 500 bajaban 0,23% y los del Nasdaq 100 0,36%.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" },
+        { "nombre": "TalkMarkets", "url": "https://talkmarkets.com/article/the-23-hour-market-is-coming-what-actually-changes-on-6-december-and-who-it-favo" }
+      ]
+    },
+    {
+      "titulo": "Petróleo: semana en baja con inventarios en alza",
+      "resumen": "El Brent cayó 1,4% el viernes a US$ 91,63 y el WTI cerró cerca de US$ 83,15. El crudo encaminó una baja semanal por el aumento de inventarios de crudo y combustibles en EE.UU., después del salto de principios de semana por los ataques con minas a buques cerca del estrecho de Ormuz.",
+      "afecta": ["Energía"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "El crudo devolvió parte de la suba que había tenido por la tensión en Ormuz.",
+      "fuentes": [
+        { "nombre": "Investomine", "url": "https://investomine.substack.com/p/weekly-market-report4-december-2026" },
+        { "nombre": "BabyPips", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-01" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Futuros del domingo: CNBC informa bajas (S&P 500 -0,23%, Nasdaq 100 -0,36%); Whistlebuzz los muestra casi planos, con el Nasdaq 100 en alza.",
+    "Petróleo WTI del viernes: un informe semanal dice que cerró en US$ 83,15 con una suba de 0,2%; otra fuente dice que ambos crudos (Brent y WTI) bajaron ese día.",
+    "Bono a 10 años: una fuente lo da en 5,01% al cierre y otra lo ubicaba cerca de 5,03% durante la rueda."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia cayó 7-8% por la posible demora de su informe 10-Q y arrastró a otras fabricantes de chips." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "Las dudas sobre los ingresos de OpenAI reavivaron el temor a que el gasto en IA no se recupere." },
+    { "sector": "Software", "tono": "negativo", "porque": "Oracle y otras empresas ligadas a la IA bajaron con el resto del sector." },
+    { "sector": "Energía", "tono": "negativo", "porque": "El crudo cerró la semana en baja por el aumento de inventarios en EE.UU." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Se espera una suba de tasas de la Fed, pero el dato débil de empleo bajó los rendimientos de los bonos." }
+  ],
+  "riesgoHoy": "Las acciones de inteligencia artificial y semiconductores son las más expuestas después de la caída del viernes y de las dudas sobre Nvidia y OpenAI. Además, toda la bolsa puede moverse fuerte con la decisión de la Fed del miércoles 9.",
+  "proximos": [
+    "8 y 9 de diciembre: reunión de la Reserva Federal; decisión de tasas y conferencia de Kevin Warsh el miércoles 9.",
+    "Próximos días: dato de inflación IPC de noviembre.",
+    "Atentos a si Nvidia presenta su informe trimestral 10-Q ante la SEC."
+  ]
+}
