@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-09-0500",
+  "fecha": "2026-12-09",
+  "hora": "05:00",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Wall Street cortó el martes una racha de tres días en baja: el S&P 500 subió 0,48%, el Dow 0,63% y el Nasdaq 0,84%, empujados por software y ciberseguridad (Microsoft +4%).",
+    "Hoy miércoles a las 14:00 de Nueva York termina la reunión de la Fed y el mercado da casi por segura (95%) una suba de 0,25 puntos en la tasa.",
+    "Nvidia siguió floja (cerró apenas abajo, cuarta rueda en baja) tras postergar su informe trimestral por debilidades en sus controles internos; Tesla volvió a caer después de que se cayeran las charlas de fusión con SpaceX.",
+    "El bono a 10 años bajó apenas a 4,98% y el petróleo WTI quedó cerca de US$ 81, con el estrecho de Ormuz todavía tenso por ataques a petroleros.",
+    "El jueves sale la inflación (IPC) de noviembre, el otro dato fuerte de la semana."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.257,08", "cambio": "+0,48%", "cambioPct": 0.48 },
+    { "nombre": "Dow Jones", "valor": "50.738,80", "cambio": "+0,63%", "cambioPct": 0.63 },
+    { "nombre": "Nasdaq", "valor": "24.026,11", "cambio": "+0,84%", "cambioPct": 0.84 },
+    { "nombre": "Bono 10 años", "valor": "4,98%", "cambio": "bajó desde 5,01% del lunes", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "≈ US$ 81", "cambio": "sin dato de cierre oficial (lunes cerró en US$ 81,59)", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "104,70", "cambio": "estable antes de la Fed", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "La Fed decide hoy y el mercado espera una suba de 0,25 puntos",
+      "resumen": "Empezó el martes la última reunión de dos días de 2026 de la Reserva Federal, presidida por Kevin Warsh. Los futuros de tasas daban cerca de 95% de chances a una suba de un cuarto de punto, por la inflación persistente y un mercado laboral firme. La decisión se conoce hoy a las 14:00 de Nueva York.",
+      "afecta": ["Todo el mercado", "Financiero", "Inmobiliario"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "El VIX bajó 6,15% a 21,83 el martes, pero las fuentes describen al mercado esperando la decisión con cautela.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html" },
+        { "nombre": "Xinhua", "url": "https://english.news.cn/northamerica/20261209/c5803a56b089484e9c82a023b947f2b4/c.html" }
+      ]
+    },
+    {
+      "titulo": "Rebote del martes liderado por software y ciberseguridad",
+      "resumen": "Los tres índices cerraron en alza y cortaron tres ruedas negativas. Microsoft subió cerca de 4%, y también saltaron CrowdStrike, Palantir, Fortinet (+9,6%), Datadog (+8,2%) y AppLovin (+11,4%). SailPoint subió alrededor de 10% tras resultados trimestrales en línea con lo esperado.",
+      "afecta": ["Software", "Tecnología", "Microsoft", "CrowdStrike", "SailPoint"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "El Nasdaq-100 sumó unos US$ 370.000 millones de valor de mercado en el día, según Yahoo Finance.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html" },
+        { "nombre": "Xinhua", "url": "https://english.news.cn/northamerica/20261209/c5803a56b089484e9c82a023b947f2b4/c.html" }
+      ]
+    },
+    {
+      "titulo": "Nvidia sigue en baja tras postergar su informe trimestral",
+      "resumen": "Nvidia anunció que demora la presentación de su 10-Q (informe trimestral ante el regulador) por debilidades materiales en sus controles internos detectadas en una investigación del directorio. El lunes cayó más de 5% y el martes cerró apenas abajo, acumulando cerca de 16% de pérdida en cuatro ruedas. También hay reportes sobre un acuerdo con reguladores chinos por la compra de Mellanox y una demanda de accionistas.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": true,
+      "impacto": "Fue el mayor lastre del S&P 500 el lunes y arrastró a otros fabricantes de chips como AMD y Micron el martes.",
+      "fuentes": [
+        { "nombre": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html" }
+      ]
+    },
+    {
+      "titulo": "Se cayeron las charlas de fusión entre Tesla y SpaceX",
+      "resumen": "Tesla informó en un documento regulatorio que terminó las negociaciones de fusión con SpaceX por no ponerse de acuerdo en la valuación. La acción cayó 10,7% el lunes, su peor rueda desde julio, y el martes perdió alrededor de 3% más.",
+      "afecta": ["Tesla", "SpaceX", "Consumo"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Tesla registró su mayor pérdida de valor de mercado en un día; SpaceX bajó solo 1,9% el lunes y el martes estuvo entre las que más subieron del Nasdaq-100.",
+      "fuentes": [
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://investing.com/news/stock-market-news/tesla-spacex-suddenly-end-megamerger-talks-over-valuation-deadlock-5073403" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q" }
+      ]
+    },
+    {
+      "titulo": "Ormuz sigue tenso, pero el petróleo encadena bajas",
+      "resumen": "Se reportó que tres petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz el lunes. Aun así, el crudo cayó varias ruedas seguidas por expectativas de exceso de oferta en el cuarto trimestre y recortes de precios de Arabia Saudita; el martes se estabilizó.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El WTI cerró el lunes en US$ 81,59 y el martes rondó los US$ 81; el Brent quedó cerca de US$ 89,8.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report" },
+        { "nombre": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" }
+      ]
+    },
+    {
+      "titulo": "Déficit comercial de EE.UU. en máximo desde marzo de 2025",
+      "resumen": "El déficit comercial de octubre fue de US$ 120.300 millones, el más alto desde marzo de 2025. Las importaciones subieron 5,8% y las exportaciones 2,8%.",
+      "afecta": ["Industria", "Consumo"],
+      "tono": "negativo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "PIB",
+      "volatilidad": false,
+      "impacto": "Las fuentes no le atribuyen un movimiento fuerte en los precios; quedó opacado por la espera de la Fed.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html" }
+      ]
+    },
+    {
+      "titulo": "Presión del gobierno sobre la Fed antes de la decisión",
+      "resumen": "Kevin Hassett, principal asesor económico de Trump, dijo que la Fed no debería subir las tasas. Además, Anadolu titula un reporte según el cual un asesor de Trump envió correos a gobernadores de la Fed pidiendo bajas de tasas; no pudimos leer ese reporte completo.",
+      "afecta": ["Todo el mercado"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Sin efecto visible en los precios; el mercado igual descuenta una suba.",
+      "fuentes": [
+        { "nombre": "Washington Examiner", "url": "https://www.washingtonexaminer.com/?p=4681039" },
+        { "nombre": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Cierre del lunes 7/12: Anadolu informa S&P 500 7.209,54 (-1,20%), Dow 50.378,31 (-0,75%) y Nasdaq 23.777,27 (-1,69%); AP (vía La Nación) informa 7.222,54 (-1%), 50.420,61 (-0,7%) y 23.826,04 (-1,5%). Los cierres del martes cuadran con las cifras de AP.",
+    "Suba de Microsoft el martes: las fuentes van de cerca de 3% a 3,99%."
+  ],
+  "sectores": [
+    { "sector": "Software", "tono": "positivo", "porque": "Rebote fuerte de Microsoft, ciberseguridad y nombres como Datadog y AppLovin." },
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia sigue golpeada por la demora de su informe y arrastró a AMD y Micron." },
+    { "sector": "Consumo", "tono": "negativo", "porque": "Tesla volvió a caer tras el fin de las charlas con SpaceX." },
+    { "sector": "Energía", "tono": "mixto", "porque": "Ataques en Ormuz contra expectativa de exceso de oferta; el crudo se estabilizó tras varias bajas." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Pendiente de la suba de tasas que se espera hoy." }
+  ],
+  "riesgoHoy": "Según las noticias, el mayor riesgo está en la decisión y el tono de la Fed a las 14:00, que puede mover a todo el mercado, sobre todo a tecnología y sectores sensibles a tasas como inmobiliario. Nvidia y los semiconductores siguen bajo presión por la incertidumbre sobre su informe.",
+  "proximos": [
+    "Miércoles 9/12, 14:00 NY: decisión de tasas de la Fed y conferencia de Kevin Warsh",
+    "Jueves 10/12: inflación IPC de noviembre",
+    "Nvidia: posible presentación de su informe trimestral 10-Q demorado",
+    "Esta semana: resultados de Synopsys, AutoZone, GameStop y Lululemon"
+  ]
+}
