@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-11-1436",
+  "fecha": "2026-12-11",
+  "hora": "14:36",
+  "momento": "cierre",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Wall Street rebota este viernes después de la peor caída del año: el jueves el S&P 500 perdió 2,9%, el Nasdaq 3% y el Dow 3,1%.",
+    "Los golpes vinieron de las dudas sobre el gasto en inteligencia artificial y de la Fed, que el miércoles subió la tasa a 4,00%-4,25% y anticipó al menos dos subas más en 2027.",
+    "La inflación de noviembre bajó apenas a 3,7% anual; los precios cayeron 0,1% en el mes por la nafta.",
+    "El petróleo WTI se desploma entre 4% y 7% (mínimo desde agosto) por menos tensión en Medio Oriente, lo que ayuda a las aerolíneas y castiga a las petroleras.",
+    "Aun con el rebote, los tres índices pierden más de 3% en la semana."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.081,46", "cambio": "+0,50%", "cambioPct": 0.50 },
+    { "nombre": "Dow Jones", "valor": "49.307,43", "cambio": "+0,32%", "cambioPct": 0.32 },
+    { "nombre": "Nasdaq", "valor": "23.561,08", "cambio": "+0,97%", "cambioPct": 0.97 },
+    { "nombre": "Bono 10 años", "valor": "4,93% (cierre del jueves)", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "78,33 USD", "cambio": "-4,37%", "cambioPct": -4.37 },
+    { "nombre": "Dólar (DXY)", "valor": "por encima de 105", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street rebota tras la venta más amplia del año",
+      "resumen": "El jueves el S&P 500 cayó 2,91% a 7.046,57, el Nasdaq 3,03% y el Dow 3,13% (1.586 puntos), por miedo al gasto en IA, inflación persistente y tasas más altas. Este viernes los índices suben a media mañana, con 9 de los 11 sectores del S&P en verde y el índice del miedo VIX bajando 11%.",
+      "afecta": ["S&P 500", "Nasdaq", "Dow Jones"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": true,
+      "impacto": "El rebote recupera solo una parte: en la semana los índices siguen perdiendo entre 3,2% y 3,5%.",
+      "fuentes": [
+        { "nombre": "BNN Bloomberg", "url": "https://bnnbloomberg.ca/markets/2026/12/11/sptsx-composite-index-down-in-late-morning-trading-us-markets-rise" },
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors" }
+      ]
+    },
+    {
+      "titulo": "La Fed subió la tasa a 4,00%-4,25% y anticipa más subas en 2027",
+      "resumen": "El miércoles 9 la Reserva Federal subió la tasa un cuarto de punto, por unanimidad (12-0), en su segunda suba del año. Sus proyecciones apuntan a al menos dos subas más el año que viene.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Fuentes la señalan como uno de los motivos de la caída del jueves; el bono a 10 años cerró el jueves en 4,93%, después de tocar 5,01% el lunes.",
+      "fuentes": [
+        { "nombre": "Schwab", "url": "https://www.schwab.com/learn/story/fomc-meeting" },
+        { "nombre": "Kiplinger", "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary" }
+      ]
+    },
+    {
+      "titulo": "Inflación de noviembre: 3,7% anual, con precios que bajan en el mes",
+      "resumen": "El IPC subió 3,7% interanual (3,8% en octubre) y cayó 0,1% mensual, la primera baja desde junio, por la nafta más barata. La inflación núcleo subió 0,2% en el mes y 2,9% en el año. Los pedidos de subsidio por desempleo subieron a 193.000.",
+      "afecta": ["Consumo", "Financiero"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "El dato salió en línea con lo esperado y el dólar se fortaleció; Al Jazeera la describe como inflación 'tercamente alta'.",
+      "fuentes": [
+        { "nombre": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high" }
+      ]
+    },
+    {
+      "titulo": "Venta en acciones de IA por dudas sobre el financiamiento del gasto",
+      "resumen": "Reuters informó que la caída del jueves se aceleró por la venta en acciones ligadas a la IA, con preocupación por cómo se financia el gasto. Antes, el WSJ había reportado que los ingresos anualizados de OpenAI se estancaron cerca de USD 50.000 millones. Broadcom presentó resultados fuertes (ventas de chips de IA +245%), pero su acción acumula cuatro meses de baja.",
+      "afecta": ["Semiconductores", "Software", "Oracle", "Broadcom", "Nvidia"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Sector",
+      "volatilidad": true,
+      "impacto": "Oracle perdió cerca de la mitad de su valor en el año; este viernes el sector tecnológico rebota y Micron sube alrededor de 7%.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" },
+        { "nombre": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/" }
+      ]
+    },
+    {
+      "titulo": "El petróleo se desploma a su nivel más bajo desde agosto",
+      "resumen": "El WTI cae entre 4% y 7% y opera entre USD 76 y 78; el Brent baja 4,2% a USD 86,39. Las fuentes lo atribuyen a menor prima de riesgo geopolítico (la Cámara de Representantes avanzó una resolución para frenar la guerra con Irán), subas de inventarios en EE.UU. y más exportaciones desde Medio Oriente.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": true,
+      "impacto": "Las petroleras (Chevron, Exxon, ConocoPhillips) bajan y las aerolíneas suben por el menor costo del combustible.",
+      "fuentes": [
+        { "nombre": "FXStreet", "url": "https://www.fxstreet.com/news/wti-slumps-below-7950-as-us-house-advances-resolution-to-halt-iran-war-202612110530" },
+        { "nombre": "TradingKey", "url": "https://www.tradingkey.com/analysis/commodities/oil/262345903-oil-wti-brent-cvx-xom-cop-oxy-iea-tradingkey" }
+      ]
+    },
+    {
+      "titulo": "El dólar retrocede desde su máximo desde marzo de 2025 y el oro rebota",
+      "resumen": "El índice dólar opera por encima de 105 tras tocar el jueves su nivel más alto desde marzo de 2025, impulsado por la suba de tasas y la demanda de refugio. Este viernes retrocede junto con los rendimientos de los bonos, y el oro y la plata rebotan.",
+      "afecta": ["Materiales"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Kitco vincula el rebote del oro y la plata con la baja del dólar, del petróleo y de los rendimientos.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "https://kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat" }
+      ]
+    },
+    {
+      "titulo": "Resultados de consumo: Stitch Fix y Chewy suben; RH, Petco y Lululemon caen",
+      "resumen": "Stitch Fix se dispara más de 40% tras su balance. Chewy sube cerca de 10% por ventas que crecieron 8,3%. RH cae tras no cumplir con ventas y ganancias, Petco se hunde 17% y Lululemon baja 7% pese a superar estimaciones, por caída en ventas comparables.",
+      "afecta": ["Consumo", "Stitch Fix", "Chewy", "RH", "Petco", "Lululemon"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": false,
+      "impacto": "Movimientos fuertes en acciones puntuales; consumo discrecional es uno de los sectores que más sube hoy (cerca de 1,7%).",
+      "fuentes": [
+        { "nombre": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026" },
+        { "nombre": "Schwab", "url": "https://www.schwab.com/learn/story/stock-market-update-open" }
+      ]
+    },
+    {
+      "titulo": "Planet Labs cae cerca de 17%",
+      "resumen": "Planet Labs figuró entre las mayores bajas previas a la apertura y cotizaba 16,86% abajo, en USD 10,28.",
+      "afecta": ["Planet Labs", "Industria"],
+      "tono": "negativo",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Baja puntual sin efecto visible en los índices.",
+      "fuentes": [
+        { "nombre": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "BNN Bloomberg da al S&P 500 +34,89 puntos (≈+0,5%) y al Nasdaq +226,74 (≈+1%) a media mañana; Motley Fool, a las 11:34, los da en +1,06% y +1,55%. Son cortes a distinta hora, no hay cierre oficial todavía.",
+    "Arbiterz pone al WTI en USD 78,33 (-4,37%); otro reporte de las 10:20 lo pone en USD 76,26 (-6,90%).",
+    "Stitch Fix: un reporte la da +41% y un recuento posterior +51%."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "mixto", "porque": "Rebote hoy (Micron +7%) después de la fuerte venta por dudas sobre el gasto en IA." },
+    { "sector": "Software", "tono": "negativo", "porque": "Oracle y otras ligadas a la IA vienen castigadas por el financiamiento del gasto." },
+    { "sector": "Energía", "tono": "negativo", "porque": "El petróleo cae a mínimos desde agosto y arrastra a las petroleras." },
+    { "sector": "Transporte", "tono": "positivo", "porque": "Las aerolíneas suben por el combustible más barato." },
+    { "sector": "Consumo", "tono": "mixto", "porque": "Sube en general, con resultados dispares: Stitch Fix y Chewy arriba; RH, Petco y Lululemon abajo." },
+    { "sector": "Comunicaciones", "tono": "positivo", "porque": "Lidera las subas del S&P 500 hoy, cerca de 1,7%." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Tasas más altas por la Fed y curva de rendimientos en su punto más plano en dos años." },
+    { "sector": "Materiales", "tono": "positivo", "porque": "Oro y plata rebotan con la baja del dólar." }
+  ],
+  "riesgoHoy": "El mayor riesgo sigue en tecnología ligada a la IA (semiconductores y software) por las dudas sobre el gasto y las tasas en suba; la energía sufre por la caída del petróleo. La volatilidad sigue alta (VIX cerca de 23).",
+  "proximos": [
+    "Lunes 14/12: resultados de Oracle.",
+    "Jueves 17/12: resultados de Micron.",
+    "Discursos de miembros de la Fed tras la suba de tasas de esta semana."
+  ]
+}
