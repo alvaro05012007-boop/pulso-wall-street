@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-12-0156",
+  "fecha": "2026-12-12",
+  "hora": "01:56",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Wall Street cerró el viernes dividido: el Nasdaq subió 1,09% y el S&P 500 0,28%, pero el Dow perdió 0,31% arrastrado por las petroleras.",
+    "Los chips lideraron el rebote: el índice de semiconductores ganó 4,2%, Broadcom 8,7% y Micron 6,6%, después de la fuerte caída del jueves.",
+    "El petróleo WTI se hundió 5,75% a USD 77,20 y Exxon y Chevron cayeron más de 5%.",
+    "Aun con el rebote, el S&P 500 perdió 3,16% en la semana y el Dow 3,48%, su segunda semana seguida en baja, con la Fed que subió tasas y anticipa más subas en 2027.",
+    "El Senado aprobó una ley transitoria que financia al gobierno hasta el 19 de marzo, horas antes del plazo de cierre."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.066,17", "cambio": "+0,28%", "cambioPct": 0.28 },
+    { "nombre": "Dow Jones", "valor": "48.993,88", "cambio": "-0,31%", "cambioPct": -0.31 },
+    { "nombre": "Nasdaq", "valor": "23.587,96", "cambio": "+1,09%", "cambioPct": 1.09 },
+    { "nombre": "Bono 10 años", "valor": "4,88%", "cambio": "-4,8 pb", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "77,20 USD", "cambio": "-5,75%", "cambioPct": -5.75 },
+    { "nombre": "Dólar (DXY)", "valor": "105,51", "cambio": "-0,15%", "cambioPct": -0.15 }
+  ],
+  "noticias": [
+    {
+      "titulo": "Cierre mixto: el Nasdaq rebota y el Dow cae por la energía",
+      "resumen": "El viernes el S&P 500 subió 0,28% a 7.066,17 y el Nasdaq 1,09% a 23.587,96, mientras el Dow bajó 154,71 puntos (0,31%) a 48.993,88. En la semana el S&P 500 perdió 3,16%, el Dow 3,48% y el Nasdaq 2,48%.",
+      "afecta": ["S&P 500", "Nasdaq", "Dow Jones"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "El rebote recuperó solo una parte de la caída de casi 3% del jueves; es la segunda semana seguida de pérdidas para el Dow y el S&P 500.",
+      "fuentes": [
+        { "nombre": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/" },
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "Los chips recuperan casi toda la caída del jueves",
+      "resumen": "El índice de semiconductores de Filadelfia subió 4,2% tras haber caído 4,7% el jueves. Broadcom cerró en USD 350,80 (+8,7%) y Micron subió 6,6%; Nvidia quedó bastante más atrás.",
+      "afecta": ["Semiconductores", "Broadcom", "Micron", "Nvidia"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "Fue el motor de la suba del Nasdaq; analistas advierten que un día de rebote no resuelve las dudas sobre el financiamiento del gasto en IA ni sobre las tasas.",
+      "fuentes": [
+        { "nombre": "Chip Dispatch", "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss" },
+        { "nombre": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026" }
+      ]
+    },
+    {
+      "titulo": "El petróleo cae casi 6% y golpea a las petroleras",
+      "resumen": "El WTI cerró en USD 77,20, con baja de 5,75%, y el Brent en USD 84,77, el nivel más bajo desde agosto. Las fuentes lo vinculan con volúmenes récord de crudo por el estrecho de Ormuz y menor prima de riesgo geopolítico.",
+      "afecta": ["Energía", "Exxon", "Chevron", "Transporte"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": true,
+      "impacto": "Exxon cayó 5,3% y Chevron 5,5%, lo que pesó sobre el Dow; la baja del crudo también ayudó a los bonos.",
+      "fuentes": [
+        { "nombre": "Investrade", "url": "https://investrade.com/market-review-december-11-2026/" },
+        { "nombre": "Wise Voter", "url": "https://wisevoter.com/world/2026/12/11/wti-crude-oil-falls-more-than-6-percent" }
+      ]
+    },
+    {
+      "titulo": "Suben los bonos: el rendimiento a 10 años baja a 4,88%",
+      "resumen": "Según Reuters, el rendimiento del bono del Tesoro a 10 años bajó 4,8 puntos básicos a 4,881%. El dólar cedió 0,15% a 105,51, aunque igual cerró otra semana en alza.",
+      "afecta": ["Financiero", "Inmobiliario"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Las fuentes atribuyen la suba de los bonos a la caída del petróleo y a las dudas sobre la IA.",
+      "fuentes": [
+        { "nombre": "Reuters (vía GV Wire)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/weekly-spread-oil-slide-ai-004434270.html" }
+      ]
+    },
+    {
+      "titulo": "La Fed subió la tasa a 4,00%-4,25% y anticipa más subas en 2027",
+      "resumen": "El miércoles 9 la Fed subió la tasa un cuarto de punto por unanimidad, su segunda suba del año. En las proyecciones, 9 de 18 miembros esperan dos subas más en 2027 y 8 esperan tres.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Las fuentes la señalan entre los motivos de la caída de la semana; la decisión fue contra la presión de Trump por bajar tasas.",
+      "fuentes": [
+        { "nombre": "Fortune", "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/" },
+        { "nombre": "KPMG", "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html" }
+      ]
+    },
+    {
+      "titulo": "El Senado aprueba fondos para evitar el cierre del gobierno",
+      "resumen": "El Senado votó 82 a 14 una ley transitoria que financia al gobierno hasta el 19 de marzo, horas antes del plazo de medianoche del viernes. La Cámara de Representantes ya la había aprobado el miércoles (344 a 74).",
+      "afecta": ["Defensa", "Industria"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Las fuentes no confirman todavía la firma presidencial; el riesgo de cierre se patea hasta marzo.",
+      "fuentes": [
+        { "nombre": "NPR", "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Bono a 10 años: Reuters lo da en 4,881% (-4,8 pb); el cierre de ICE lo pone en 4,8831% (-2,81 pb).",
+    "Russell 2000: varias fuentes lo dan -0,26% en el día a 2.646,16; Chron da una baja de 4,6%, que parece ser la de la semana.",
+    "Broadcom y Micron: reportes de media sesión las daban +6% a +7,5%; al cierre Broadcom +8,7% y Micron +6,6%."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "positivo", "porque": "El índice de chips subió 4,2% y recuperó casi toda la caída del jueves." },
+    { "sector": "Energía", "tono": "negativo", "porque": "El petróleo cayó casi 6% y Exxon y Chevron perdieron más de 5%." },
+    { "sector": "Transporte", "tono": "positivo", "porque": "El combustible más barato favorece a las aerolíneas." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Bajan los rendimientos el viernes, pero la Fed anticipa más subas de tasas." },
+    { "sector": "Inmobiliario", "tono": "mixto", "porque": "Alivio por la baja del bono a 10 años, con tasas que siguen altas." }
+  ],
+  "riesgoHoy": "Según las noticias, el riesgo sigue concentrado en tecnología ligada a la IA (dudas sobre el financiamiento del gasto) y en energía por la caída del petróleo; las tasas altas y una Fed que anticipa más subas pesan sobre todo el mercado.",
+  "proximos": [
+    "Lunes 14/12: resultados de Oracle.",
+    "Jueves 17/12: resultados de Micron.",
+    "Discursos de miembros de la Fed tras la suba de tasas.",
+    "Firma de la ley de financiamiento del gobierno (vigente hasta el 19/3)."
+  ]
+}
