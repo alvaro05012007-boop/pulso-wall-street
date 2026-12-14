@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-14-1731",
+  "fecha": "2026-12-14",
+  "hora": "17:31",
+  "momento": "cierre",
+  "tonoGeneral": "negativo",
+  "enSegundos": [
+    "Wall Street cerró el lunes en baja después de borrar la suba de la apertura: el S&P 500 cayó 1,15%, el Nasdaq 1,18% y el Dow 1,01% (casi 500 puntos).",
+    "Los bancos fueron de lo peor: JPMorgan perdió cerca de 3% y Goldman Sachs 1,8%; las acciones de los grandes bancos ya suman 11 ruedas seguidas en baja.",
+    "Oracle presentó resultados después del cierre y superó lo esperado (ingresos de USD 22.090 millones y ganancia de USD 2,04 por acción); su acción subía en el after hours.",
+    "El petróleo WTI cerró con una suba de 0,4%, a USD 77,52, por nuevos ataques en Medio Oriente, después de la fuerte caída de la semana pasada.",
+    "Mañana martes llega el dato de precios mayoristas (PPI) de noviembre; el miércoles, las ventas minoristas."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "6.984,58", "cambio": "-1,15%", "cambioPct": -1.15 },
+    { "nombre": "Dow Jones", "valor": "48.499,55", "cambio": "-1,01%", "cambioPct": -1.01 },
+    { "nombre": "Nasdaq", "valor": "23.308,75", "cambio": "-1,18%", "cambioPct": -1.18 },
+    { "nombre": "Bono 10 años", "valor": "4,86%", "cambio": "-4 pb", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "77,52 USD", "cambio": "+0,4%", "cambioPct": 0.4 },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street cierra con caídas de más de 1% tras perder la suba de la mañana",
+      "resumen": "Las acciones abrieron en alza pero se dieron vuelta: el S&P 500 terminó en 6.984,58 (-1,15%), el Nasdaq en 23.308,75 (-1,18%) y el Dow en 48.499,55 (-494 puntos, -1,01%). Fue la primera rueda de la última semana completa antes de Navidad, después de dos semanas seguidas en baja.",
+      "afecta": ["S&P 500", "Dow Jones", "Nasdaq"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "El S&P 500 cerró por debajo de 7.000 puntos y profundiza la caída de más de 3% de la semana pasada.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html" },
+        { "nombre": "Kiplinger", "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today" },
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails" }
+      ]
+    },
+    {
+      "titulo": "Oracle supera las expectativas y su acción sube después del cierre",
+      "resumen": "Oracle informó ingresos de unos USD 22.090 millones (se esperaban unos 21.300) y una ganancia ajustada de USD 2,04 por acción (se esperaban 1,89). Sus ingresos de nube crecieron 80%, a USD 14.300 millones, y proyectó para el próximo trimestre una ganancia ajustada de USD 2,03 a 2,11 por acción.",
+      "afecta": ["Oracle", "Software", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "La acción subía en las operaciones fuera de hora, entre 2,8% y 6% según la fuente; venía de perder casi la mitad de su valor en el año.",
+      "fuentes": [
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html" },
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" }
+      ]
+    },
+    {
+      "titulo": "Los bancos siguen cayendo: JPMorgan y Goldman Sachs, de lo peor del Dow",
+      "resumen": "JPMorgan cayó cerca de 3% y Goldman Sachs 1,8%. Según CNBC (citado por TipRanks), las acciones de los grandes bancos estadounidenses acumulan 11 ruedas seguidas en baja; AP ubica a JPMorgan unos 19% por debajo de su máximo de agosto.",
+      "afecta": ["Financiero", "JPMorgan", "Goldman Sachs"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "Los bancos fueron uno de los principales lastres del Dow en la jornada.",
+      "fuentes": [
+        { "nombre": "Kiplinger", "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today" },
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails" },
+        { "nombre": "AP (vía CP24)", "url": "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/" }
+      ]
+    },
+    {
+      "titulo": "La suba de tasas de la Fed sigue pesando sobre las acciones",
+      "resumen": "TipRanks vincula la debilidad de los bancos a la suba de 0,25 punto que hizo la Fed el 9 de diciembre, que encarece el costo del capital. La Fed además dejó abierta la puerta a más subas el año próximo, algo que las fuentes señalan como uno de los motivos de la caída de la semana pasada.",
+      "afecta": ["Financiero", "Tecnología", "Inmobiliario"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "El bono a 10 años bajó levemente, a 4,86%, según Trading Economics.",
+      "fuentes": [
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails" },
+        { "nombre": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield" }
+      ]
+    },
+    {
+      "titulo": "El petróleo sube levemente por temor a más ataques en Medio Oriente",
+      "resumen": "El WTI para enero cerró con una suba de 0,4%, a USD 77,52, y el Brent quedó casi sin cambios en USD 84,78. Reuters atribuyó el rebote al temor a nuevos ataques de los hutíes, después de que el viernes el crudo tocara su nivel más bajo desde agosto.",
+      "afecta": ["Energía", "Exxon Mobil", "Chevron"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "El crudo recupera una parte mínima de la caída de más de 7% de la semana pasada.",
+      "fuentes": [
+        { "nombre": "Bloomberg (vía Rigzone)", "url": "https://www.rigzone.com/news/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article" },
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180" }
+      ]
+    },
+    {
+      "titulo": "La tecnología ligada a IA vuelve a caer",
+      "resumen": "Las acciones tecnológicas oscilaron durante el día y terminaron en baja junto con los bancos, según AP y FXEmpire. El Nasdaq fue el índice que más cayó, en un contexto de dudas sobre la inversión en inteligencia artificial y el costo de financiarla.",
+      "afecta": ["Tecnología", "Semiconductores", "Nvidia"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "El Nasdaq perdió 1,18% y quedó por debajo de 23.400 puntos.",
+      "fuentes": [
+        { "nombre": "AP (vía CP24)", "url": "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/" },
+        { "nombre": "FXEmpire", "url": "https://fxempire.com/forecasts/article/nasdaq-index-and-sp500-early-rally-fades-as-banks-and-tech-stocks-fall-1652271" }
+      ]
+    },
+    {
+      "titulo": "Semana de bancos centrales y datos: PPI mañana, BCE y Banco de Japón después",
+      "resumen": "El martes se publica el índice de precios al productor (PPI) de noviembre y el miércoles las ventas minoristas. Las fuentes esperan subas de tasas del BCE el jueves y del Banco de Japón el viernes.",
+      "afecta": ["Financiero"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Son eventos y expectativas por venir, todavía sin efecto en precios.",
+      "fuentes": [
+        { "nombre": "Charles Schwab", "url": "https://www.schwab.com/learn/story/stock-market-update-open" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Suba de Oracle en el after hours: Benzinga habla de cerca de 2,8% (USD 101,37), Yahoo Finance y TipRanks de alrededor de 4% y MLQ de 6%; probablemente son mediciones a distintas horas.",
+    "Causa de la caída de los bancos: Kiplinger la atribuye a preocupaciones de ciberseguridad en el sector financiero, mientras que TipRanks la vincula a la suba de tasas de la Fed del 9 de diciembre."
+  ],
+  "sectores": [
+    { "sector": "Financiero", "tono": "negativo", "porque": "JPMorgan y Goldman Sachs encabezaron las caídas; los grandes bancos llevan 11 ruedas en baja." },
+    { "sector": "Software", "tono": "positivo", "porque": "Oracle superó las expectativas y su acción subía después del cierre." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "El Nasdaq fue el índice que más cayó por las dudas sobre la inversión en IA." },
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Acompañaron la baja de la tecnología ligada a IA." },
+    { "sector": "Energía", "tono": "mixto", "porque": "El crudo subió apenas 0,4% tras tocar mínimos desde agosto la semana pasada." }
+  ],
+  "riesgoHoy": "Según las fuentes, los bancos (11 ruedas seguidas en baja) y la tecnología ligada a IA son lo más golpeado; el dato de PPI de mañana puede sumar presión sobre las tasas.",
+  "proximos": [
+    "Martes 15/12: precios al productor (PPI) de noviembre",
+    "Miércoles 16/12: ventas minoristas de noviembre; resultados de Lennar",
+    "Jueves 17/12: decisión del BCE; declaración de Lutnick sobre exportación de chips; resultados de Micron y Nike",
+    "Viernes 18/12: decisión del Banco de Japón; vencimiento trimestral de opciones"
+  ]
+}
