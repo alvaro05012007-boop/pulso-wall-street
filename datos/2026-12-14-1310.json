@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-14-1310",
+  "fecha": "2026-12-14",
+  "hora": "13:10",
+  "momento": "cierre",
+  "tonoGeneral": "negativo",
+  "enSegundos": [
+    "Wall Street abrió en suba pero al mediodía del lunes giró a la baja: el S&P 500 cedía alrededor de 0,3-0,4% y el Dow entre 0,4% y 0,6%, con el Nasdaq casi plano.",
+    "Oracle subía cerca de 4% antes de presentar resultados hoy después del cierre, que el mercado mira como termómetro de la inversión en inteligencia artificial.",
+    "La Fed subió tasas la semana pasada y el presidente de la Fed de St. Louis, Musalem, dijo que todavía hacen falta más subas; la Casa Blanca hizo una audiencia contra la gobernadora Lisa Cook.",
+    "El petróleo rebotaba alrededor de 1% (WTI cerca de USD 78) por nuevos ataques en Medio Oriente, después de una semana con caída de más de 7%.",
+    "Semana cargada: precios mayoristas (PPI) el martes, ventas minoristas el miércoles, Micron y Nike el jueves, y decisiones del BCE y del Banco de Japón."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.047,43", "cambio": "-0,27%", "cambioPct": -0.27 },
+    { "nombre": "Dow Jones", "valor": "48.779,89", "cambio": "-0,44%", "cambioPct": -0.44 },
+    { "nombre": "Nasdaq", "valor": "23.572,90", "cambio": "-0,06%", "cambioPct": -0.06 },
+    { "nombre": "Bono 10 años", "valor": "4,85%", "cambio": "-3,6 pb", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "77,65 USD", "cambio": "+0,58%", "cambioPct": 0.58 },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street da vuelta y cae al mediodía en la última semana completa antes de Navidad",
+      "resumen": "Las acciones abrieron con subas (S&P 500 +0,4%, Nasdaq +0,8%), pero cerca del mediodía pasaron a terreno negativo: Yahoo Finance mostraba al Dow -0,6%, el S&P 500 -0,4% y el Nasdaq -0,2%. El índice de volatilidad VIX subía casi 4%, a 24,16.",
+      "afecta": ["S&P 500", "Dow Jones", "Nasdaq"],
+      "tono": "negativo",
+      "hora": "12:58",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Se borró el rebote de la apertura; el S&P 500 y el Dow vienen de dos semanas seguidas en baja.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" }
+      ]
+    },
+    {
+      "titulo": "Oracle presenta resultados hoy y sube antes del dato",
+      "resumen": "Oracle informa sus números después del cierre. Las acciones subían alrededor de 4% en la previa; los analistas esperan una ganancia de unos USD 1,89 por acción con ingresos de unos USD 21.300 millones, y preocupa cuánto se está endeudando para financiar su expansión en IA.",
+      "afecta": ["Oracle", "Software", "Tecnología"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "Las fuentes lo presentan como una lectura clave del negocio de IA, que viene golpeado por el aumento del costo del crédito.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" }
+      ]
+    },
+    {
+      "titulo": "Musalem (Fed de St. Louis): las tasas siguen bajas y harán falta más subas",
+      "resumen": "Tras la suba de 0,25 punto de la semana pasada, el gráfico de puntos de la Fed muestra al menos dos subas más en 2027. Musalem dijo que las tasas todavía están demasiado bajas. En Polymarket, la chance de dos subas en 2027 figura en 35%.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Las fuentes vinculan la suba del costo del crédito con la presión reciente sobre las acciones ligadas a IA.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" }
+      ]
+    },
+    {
+      "titulo": "La Casa Blanca hace una audiencia contra la gobernadora de la Fed Lisa Cook",
+      "resumen": "El gobierno de Trump realizó el lunes una audiencia sobre acusaciones de fraude hipotecario contra la gobernadora de la Fed Lisa Cook, que dijo que no iba a asistir.",
+      "afecta": ["Financiero"],
+      "tono": "negativo",
+      "hora": "11:23",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Suma ruido sobre la independencia de la Fed; las fuentes no le atribuyen un movimiento puntual de precios.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" }
+      ]
+    },
+    {
+      "titulo": "El petróleo rebota por nuevos ataques en Medio Oriente",
+      "resumen": "El Brent subía cerca de 1% a unos USD 85 y el WTI a casi USD 78, después de tocar el viernes su nivel más bajo desde agosto y perder más de 7% en la semana. Nuevos ataques en la región reavivaron las dudas sobre el suministro, aunque el petróleo sigue fluyendo pese a la guerra con Irán.",
+      "afecta": ["Energía", "Exxon Mobil", "Chevron"],
+      "tono": "mixto",
+      "hora": "09:46",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El crudo recupera una parte pequeña de la fuerte caída de la semana pasada.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" },
+        { "nombre": "AP (vía ABC News)", "url": "https://abcnews.com/Business/wireStory/world-shares-gain-after-ai-stocks-steady-wall-138896855" }
+      ]
+    },
+    {
+      "titulo": "Lutnick declarará el jueves sobre controles de exportación de chips",
+      "resumen": "El secretario de Comercio, Howard Lutnick, tiene previsto declarar el jueves sobre los controles de exportación de chips y el escándalo que involucra a Nvidia.",
+      "afecta": ["Semiconductores", "Nvidia"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "Nvidia cayó 5,5% el jueves pasado y rebotó 1,4% el viernes; hoy figuraba en baja de alrededor de 1%.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" },
+        { "nombre": "AP (vía ABC News)", "url": "https://abcnews.com/Business/wireStory/world-shares-gain-after-ai-stocks-steady-wall-138896855" }
+      ]
+    },
+    {
+      "titulo": "Semana de bancos centrales: BCE y Banco de Japón, con subas esperadas",
+      "resumen": "Se espera que el BCE suba su tasa de depósito el jueves y que el Banco de Japón la lleve a 1,5% el viernes; también se reúne el Banco de Inglaterra. En Estados Unidos llegan el PPI de noviembre el martes y las ventas minoristas el miércoles.",
+      "afecta": ["Financiero"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Son expectativas de las fuentes, todavía no decisiones.",
+      "fuentes": [
+        { "nombre": "AP (vía ABC News)", "url": "https://abcnews.com/Business/wireStory/world-shares-gain-after-ai-stocks-steady-wall-138896855" }
+      ]
+    },
+    {
+      "titulo": "HSBC proyecta el S&P 500 en 8.500 puntos para 2027",
+      "resumen": "En su perspectiva para 2027, HSBC fijó un objetivo de 8.500 para el S&P 500, cerca de 19% por encima de los niveles actuales.",
+      "afecta": ["S&P 500"],
+      "tono": "positivo",
+      "hora": "10:55",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Es una proyección del banco, no un dato; no se reflejó en los precios del día.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Yahoo Finance muestra dos fotos distintas del mediodía: en el texto (12:58) Dow -0,6%, S&P 500 -0,4% y Nasdaq -0,2%; en la barra de cotizaciones Dow -0,44%, S&P 500 -0,27% y Nasdaq -0,06%. En la tabla de índices se usó la barra; ninguno es el cierre.",
+    "Para la apertura, Benzinga habló de futuros en suba y Yahoo Finance de subas al abrir (S&P 500 +0,4%), mientras que la misma Yahoo Finance reportó luego caídas: el mercado cambió de signo durante la mañana."
+  ],
+  "sectores": [
+    { "sector": "Software", "tono": "mixto", "porque": "Oracle sube antes de resultados, pero preocupa su endeudamiento para IA." },
+    { "sector": "Tecnología", "tono": "negativo", "porque": "Las acciones ligadas a IA siguen presionadas por la suba del costo del crédito." },
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Nvidia baja y se acerca la declaración de Lutnick sobre controles de exportación de chips." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El crudo rebota cerca de 1% por nuevos ataques en Medio Oriente." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Tasas más altas por más tiempo y ruido político alrededor de la Fed." }
+  ],
+  "riesgoHoy": "Según las fuentes, la tecnología ligada a IA (Oracle reporta después del cierre) y los semiconductores son lo más expuesto hoy; el petróleo sigue sensible a la guerra con Irán.",
+  "proximos": [
+    "Lunes 14/12: resultados de Oracle después del cierre",
+    "Martes 15/12: precios al productor (PPI) de noviembre; cena Trump-Xi en Mar-a-Lago; cumbre del G20 en Miami durante la semana",
+    "Miércoles 16/12: ventas minoristas de noviembre; resultados de Lennar",
+    "Jueves 17/12: decisión del BCE; declaración de Lutnick sobre exportación de chips; resultados de Micron y Nike",
+    "Viernes 18/12: decisión del Banco de Japón; vencimiento trimestral de opciones (triple witching)"
+  ]
+}
