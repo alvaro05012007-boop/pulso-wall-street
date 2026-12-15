@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-15-0931",
+  "fecha": "2026-12-15",
+  "hora": "09:31",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Los futuros de Wall Street suben antes de la apertura (S&P 500 entre +0,5% y +0,8% según la hora y la fuente), después de la caída de más de 1% del lunes.",
+    "El impulso viene de Oracle: superó lo esperado, sus ingresos de nube crecieron 80% y anunció USD 42.000 millones en contratos nuevos; su acción sube entre 3% y 5% antes de la apertura.",
+    "A las 8:30 de Nueva York sale el dato de precios mayoristas (PPI) de noviembre: se espera una inflación anual de 5,9%, por debajo del 6,5% de octubre.",
+    "El contexto sigue siendo difícil: la Fed subió la tasa a 4%-4,25% el 9 de diciembre y proyecta dos subas más en 2027, y los bancos vienen de 11 ruedas seguidas en baja.",
+    "El petróleo WTI se mueve cerca de USD 77, después de caer alrededor de 25% en seis semanas."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "6.984,58 (cierre lunes)", "cambio": "futuros +0,5%", "cambioPct": 0.5 },
+    { "nombre": "Dow Jones", "valor": "48.499,55 (cierre lunes)", "cambio": "futuros +0,4%", "cambioPct": 0.4 },
+    { "nombre": "Nasdaq", "valor": "23.308,75 (cierre lunes)", "cambio": "futuros Nasdaq-100 +0,6%", "cambioPct": 0.6 },
+    { "nombre": "Bono 10 años", "valor": "4,86% (cierre lunes)", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "cerca de 77,00 USD", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Oracle supera las expectativas y empuja a los futuros",
+      "resumen": "Oracle informó ingresos de USD 22.090 millones (+38%) contra USD 21.320 millones esperados, y sus ingresos de nube subieron 80%, a USD 14.300 millones, con la infraestructura de nube creciendo 146%. Para el próximo trimestre proyecta ingresos +36% a +40% y anunció USD 42.000 millones en contratos nuevos con Google y Meta, entre otros.",
+      "afecta": ["Oracle", "Software", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "La acción sube entre 3% y 4,9% antes de la apertura y las fuentes la señalan como el motor de la suba de los futuros.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-jumps-earnings-beat-112232211.html" },
+        { "nombre": "Unusual Whales", "url": "https://unusualwhales.com/news/oracle-stock-rises-premarket-earnings-guidance-2026-12-15" }
+      ]
+    },
+    {
+      "titulo": "Futuros en alza tras un lunes de caídas de más de 1%",
+      "resumen": "Después de que el S&P 500 cayera 1,15% el lunes y cerrara por debajo de 7.000 puntos, los futuros suben el martes. Yahoo Finance mostró temprano subas de 0,6% (Dow), 0,8% (S&P 500) y 1% (Nasdaq-100), que luego se moderaron a 0,4%, 0,5% y 0,6%.",
+      "afecta": ["S&P 500", "Dow Jones", "Nasdaq"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Rebote previo a la apertura, después de que la semana pasada fuera el peor arranque de diciembre desde 2018 según una fuente.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html" },
+        { "nombre": "AOL (Yahoo Finance)", "url": "https://www.aol.com/articles/stock-market-today-dow-p-093033000.html" },
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html" }
+      ]
+    },
+    {
+      "titulo": "Hoy se publica el PPI de noviembre",
+      "resumen": "A las 8:30 de Nueva York sale el índice de precios al productor (inflación mayorista) de noviembre. El consenso que muestra Investing.com espera -0,2% mensual y 5,9% anual, contra 6,5% anual en octubre, el nivel más alto desde noviembre de 2022.",
+      "afecta": ["Financiero", "Tecnología"],
+      "tono": "neutral",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hipotesis",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "Todavía sin efecto en precios: es un dato por publicar que las fuentes marcan como foco del día.",
+      "fuentes": [
+        { "nombre": "Investing.com", "url": "https://www.investing.com/economic-calendar/ppi-734" },
+        { "nombre": "Trading Economics", "url": "https://tradingeconomics.com/united-states/producer-prices-change" }
+      ]
+    },
+    {
+      "titulo": "La Fed subió las tasas y proyecta más subas en 2027",
+      "resumen": "El 9 de diciembre la Fed de Kevin Warsh subió la tasa 0,25 punto, al rango de 4% a 4,25%, y la mediana de sus proyecciones muestra dos subas más en 2027. La inflación PCE anual fue de 3,8% en octubre; el presidente Trump criticó la decisión.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Las fuentes la mencionan entre los motivos de la caída de la semana pasada y de la debilidad de los bancos.",
+      "fuentes": [
+        { "nombre": "Central Banking", "url": "https://www.centralbanking.com/node/7978186" },
+        { "nombre": "Global Finance", "url": "https://gfmag.com/economics-policy-regulation/fed-hikes-rates-signals-for-more/" },
+        { "nombre": "Reserva Federal", "url": "https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf" }
+      ]
+    },
+    {
+      "titulo": "El petróleo se estanca cerca de USD 77 por temor a exceso de oferta",
+      "resumen": "El WTI se mantiene en un rango estrecho alrededor de USD 77 el martes, después de caer cerca de 25% en las últimas seis semanas. FXStreet atribuye la falta de rebote a la preocupación por un exceso de oferta.",
+      "afecta": ["Energía", "Exxon Mobil", "Chevron"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "El crudo no recupera terreno tras la fuerte baja de las últimas semanas.",
+      "fuentes": [
+        { "nombre": "FXStreet", "url": "https://fxstreet.com/news/wti-oil-remains-stalled-near-7700-with-oversupply-concerns-holding-rallies-202612150929" }
+      ]
+    },
+    {
+      "titulo": "Cloudflare sube antes de la apertura por un acuerdo de IA",
+      "resumen": "Según un resumen previo a la apertura, Cloudflare sube 7% por un acuerdo vinculado a inteligencia artificial. No encontré otra fuente que detalle el acuerdo.",
+      "afecta": ["Cloudflare", "Software"],
+      "tono": "positivo",
+      "importancia": "baja",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción sube cerca de 7% antes de la apertura.",
+      "fuentes": [
+        { "nombre": "Unusual Whales", "url": "https://unusualwhales.com/news/premarket-brief-stocks-cloudflare-oracle-2026-12-15" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Futuros: una actualización temprana de Yahoo Finance daba S&P 500 +0,8% y Nasdaq-100 +1%, y una posterior (republicada por AOL) +0,5% y +0,6%; parecen mediciones a distintas horas.",
+    "Suba de Oracle antes de la apertura: Unusual Whales habla de 4,9%, otra fuente de 4,5% (USD 103) y otra de más de 3%."
+  ],
+  "sectores": [
+    { "sector": "Software", "tono": "positivo", "porque": "Oracle y Cloudflare suben antes de la apertura por resultados y acuerdos de IA." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Los futuros del Nasdaq-100 lideran la suba tras los resultados de Oracle." },
+    { "sector": "Financiero", "tono": "negativo", "porque": "Los bancos vienen de 11 ruedas seguidas en baja y la Fed proyecta más subas de tasas." },
+    { "sector": "Energía", "tono": "mixto", "porque": "El WTI se estanca cerca de USD 77 tras caer 25% en seis semanas." }
+  ],
+  "riesgoHoy": "Según las fuentes, el dato de PPI de las 8:30 puede mover tasas y acciones; los bancos y la tecnología ligada a IA siguen siendo lo más golpeado de las últimas semanas.",
+  "proximos": [
+    "Martes 15/12, 8:30 NY: precios al productor (PPI) de noviembre",
+    "Miércoles 16/12: ventas minoristas de noviembre; resultados de Lennar",
+    "Jueves 17/12: decisión del BCE; resultados de Micron y Nike",
+    "Viernes 18/12: decisión del Banco de Japón; vencimiento trimestral de opciones"
+  ]
+}
