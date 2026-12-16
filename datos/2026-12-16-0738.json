@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-16-0738",
+  "fecha": "2026-12-16",
+  "hora": "07:38",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "El martes Wall Street cayó fuerte: el S&P 500 perdió 1,3% y cerró en 6.893,46, su nivel más bajo desde abril, y el Dow bajó 1,62% y borró toda la ganancia de 2026.",
+    "La causa principal fue la inflación mayorista (PPI) de noviembre: la general bajó 0,1%, pero la núcleo subió 0,4%, el doble de lo esperado, y reforzó la idea de que la Fed vuelva a subir la tasa en enero.",
+    "Oracle fue la excepción: subió cerca de 10% por sus buenos resultados, mientras Nvidia cayó alrededor de 3,6% a su mínimo del año tras frenar envíos de cuatro chips a China.",
+    "Esta mañana los futuros rebotan (S&P 500 entre +0,7% y +0,8%, Nasdaq-100 cerca de +1%), con los chips adelante.",
+    "A las 8:30 de Nueva York sale el dato de ventas minoristas de noviembre, y después del cierre informan Jabil y Lennar."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "6.893,46 (cierre martes)", "cambio": "futuros +0,7%", "cambioPct": 0.7 },
+    { "nombre": "Dow Jones", "valor": "47.713,51 (cierre martes)", "cambio": "futuros +0,3%", "cambioPct": 0.29 },
+    { "nombre": "Nasdaq", "valor": "23.106,43 (cierre martes)", "cambio": "futuros Nasdaq-100 +1,06%", "cambioPct": 1.06 },
+    { "nombre": "Bono 10 años", "valor": "4,83% (cierre martes)", "cambio": "-0,02 pp", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "76,68 USD (futuros)", "cambio": "+0,8%", "cambioPct": 0.8 },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "La inflación mayorista núcleo sorprende al alza y hunde a Wall Street",
+      "resumen": "El índice de precios al productor (PPI) de noviembre bajó 0,1% en general por la caída de 15,6% de la nafta, pero el núcleo subió 0,4%, el doble de lo esperado. El mercado abrió en alza por Oracle, pero la suba se dio vuelta y las 11 grandes ramas del S&P 500 cerraron en baja.",
+      "afecta": ["Mercado en general", "Financiero", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "El S&P 500 cayó 1,3% a su menor cierre desde abril y el Dow bajó 1,62%, quedando en negativo para 2026.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html" },
+        { "nombre": "Reuters (vía WTAQ)", "url": "https://wtaq.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/" }
+      ]
+    },
+    {
+      "titulo": "Crecen las apuestas a otra suba de tasas de la Fed en enero",
+      "resumen": "Tras el PPI, el funcionario de la Fed John Williams dijo que es probable \"algo más de ajuste\" el año próximo. Los futuros de tasas pasaron a reflejar una suba en enero; la Fed ya había subido la tasa a 4%-4,25% el 9 de diciembre.",
+      "afecta": ["Financiero", "Inmobiliario", "Tecnología"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Las fuentes atribuyen a este temor a más subas la reversión del mercado en la tarde del martes.",
+      "fuentes": [
+        { "nombre": "TradingKey", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262350149-dow-falls-800-points-nvidia-hits-year-low-oracle-jumps-10-percent-tradingkey" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html" }
+      ]
+    },
+    {
+      "titulo": "Nvidia frena envíos a China de chips permitidos y toca su mínimo del año",
+      "resumen": "Según Reuters, Nvidia avisó a clientes chinos que suspende los envíos de varios chips de IA que cumplen las reglas de exportación de EE.UU. (entre ellos L20, RTX Pro 5000 y RTX Pro 6000D). No dijo por qué ni por cuánto tiempo; la empresa está bajo investigaciones por presunto desvío de chips a China. El secretario de Comercio, Howard Lutnick, declara el 17 de diciembre ante el Senado sobre el tema.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "La acción de Nvidia cayó alrededor de 3,6%, a su mínimo de 2026; esta mañana sube cerca de 1,5% antes de la apertura.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html" },
+        { "nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" }
+      ]
+    },
+    {
+      "titulo": "Oracle sube cerca de 10% y es la mejor del S&P 500",
+      "resumen": "Oracle informó ingresos de unos USD 22.090 millones contra USD 21.320 millones esperados y anunció USD 42.000 millones en contratos nuevos, entre ellos con Alphabet y Meta.",
+      "afecta": ["Oracle", "Software"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "La acción cerró con una suba de 9,9%, pero no alcanzó para sostener al mercado.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/market-summary/26/12/64172904/crude-oil-down-over-2-oracle-shares-jump-following-strong-q2-results" }
+      ]
+    },
+    {
+      "titulo": "Futuros en alza antes de la apertura, con los chips adelante",
+      "resumen": "Los futuros del S&P 500 suben entre 0,7% y 0,8% y los del Nasdaq-100 cerca de 1%, después de dos ruedas de caídas. Las acciones de chips lideran y Nvidia sube cerca de 1,5% luego de que Trump respaldara públicamente a Jensen Huang.",
+      "afecta": ["Semiconductores", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Las cifras de los futuros varían según la hora y la fuente; algunas muestran al Dow casi sin cambios.",
+      "fuentes": [
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales" },
+        { "nombre": "Yahoo Finance (vía AOL)", "url": "https://www.aol.com/articles/stock-market-today-dow-p-093640000.html" }
+      ]
+    },
+    {
+      "titulo": "La energía fue el peor sector del martes",
+      "resumen": "Las acciones de energía cayeron 2,4%, la peor rama del S&P 500, con el petróleo en baja. Esta mañana el WTI rebota cerca de 0,8%, a unos USD 76,7.",
+      "afecta": ["Energía"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Reuters señala a la energía como una de las ramas que más pesaron en el cierre del martes.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html" },
+        { "nombre": "STL News", "url": "https://www.stl.news/stock-market-today-update-december-16-2026-1230-am-et/" }
+      ]
+    },
+    {
+      "titulo": "Hoy: ventas minoristas de noviembre y resultados de Jabil y Lennar",
+      "resumen": "A las 8:30 de Nueva York se publican las ventas minoristas de noviembre. En resultados se esperan Jabil y Lennar, y Micron también aparece en la agenda de la semana.",
+      "afecta": ["Consumo", "Hardware", "Inmobiliario"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": true,
+      "impacto": "Las fuentes lo marcan como el dato clave del día, sin cifra publicada todavía.",
+      "fuentes": [
+        { "nombre": "StockEvents", "url": "https://stockevents.app/en/economic-calendar/day/2026-12-16" },
+        { "nombre": "Tickmill", "url": "https://www.tickmill.com/blog/daily-market-outlook-december-16-2026" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Bono a 10 años: Trading Economics y Yahoo Finance lo dan en 4,83%-4,84% al cierre del martes; Babypips dice 4,90%.",
+    "Petróleo: Babypips dice que el WTI cayó 7,78% a USD 77,41, una baja que ninguna otra fuente consultada confirma; STL News lo da esta mañana en USD 76,68 (+0,8%).",
+    "Nasdaq del martes: durante el día algunas fuentes lo daban en alza (+0,7% a +0,9%), pero cerró con una baja de 0,87%-0,9%.",
+    "Nvidia: las fuentes dan cierres entre USD 119,03 y USD 119,22."
+  ],
+  "sectores": [
+    { "sector": "Energía", "tono": "negativo", "porque": "Fue la peor rama del S&P 500 el martes, con -2,4%." },
+    { "sector": "Semiconductores", "tono": "mixto", "porque": "Nvidia tocó su mínimo del año por el freno a envíos a China, pero los chips lideran la suba de los futuros hoy." },
+    { "sector": "Software", "tono": "positivo", "porque": "Oracle subió cerca de 10% por sus resultados y contratos nuevos." },
+    { "sector": "Financiero", "tono": "negativo", "porque": "Todas las ramas cerraron en baja y crecen las apuestas a otra suba de tasas en enero." },
+    { "sector": "Consumo", "tono": "neutral", "porque": "Hoy se conocen las ventas minoristas de noviembre." }
+  ],
+  "riesgoHoy": "Según las noticias, el mayor riesgo está en lo sensible a tasas (tecnología, inmobiliario) si las ventas minoristas salen fuertes y alimentan la idea de otra suba de la Fed, y en los semiconductores por la incertidumbre de Nvidia con China.",
+  "proximos": [
+    "Miércoles 16/12, 8:30 NY: ventas minoristas de noviembre.",
+    "Miércoles 16/12: resultados de Jabil y Lennar.",
+    "Jueves 17/12: Howard Lutnick declara ante el Comité Bancario del Senado sobre Nvidia y controles de exportación de chips.",
+    "Jueves 17/12: decisiones de tasas del Banco de Inglaterra y del BCE.",
+    "Esta semana: resultados de Micron."
+  ]
+}
