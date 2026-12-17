@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-17-0021",
+  "fecha": "2026-12-17",
+  "hora": "00:21",
+  "momento": "apertura",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "Wall Street rebotó fuerte el miércoles 16: el S&P 500 subió 1,2%, el Nasdaq 1,5% y el Dow 0,4%, después de que el S&P entrara en corrección el día anterior.",
+    "Los chips lideraron: Micron saltó cerca de 8% por un acuerdo de US$ 8.500 millones con Apple, un día antes de presentar resultados.",
+    "Pekín dijo que Trump le ofreció a Xi exportar más chips a China; la Casa Blanca no lo confirmó, pero Nvidia y el sector subieron igual.",
+    "Las ventas minoristas de noviembre quedaron planas, aunque sin nafta ni autos crecieron 0,7%, lo que mantiene vivas las apuestas a otra suba de tasas de la Fed en enero.",
+    "El petróleo WTI subió casi 3% por una baja inesperada de inventarios y ataques a buques en Medio Oriente, y las aerolíneas cayeron."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "6.974,08", "cambio": "+1,2%", "cambioPct": 1.2 },
+    { "nombre": "Dow Jones", "valor": "47.916,42", "cambio": "+0,4%", "cambioPct": 0.4 },
+    { "nombre": "Nasdaq", "valor": "23.448,50", "cambio": "+1,5%", "cambioPct": 1.5 },
+    { "nombre": "Bono 10 años", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "78,34", "cambio": "+2,97%", "cambioPct": 2.97 },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Rebote fuerte en Wall Street liderado por chips e IA",
+      "resumen": "El S&P 500 ganó 80,62 puntos (1,2%) hasta 6.974,08, el Nasdaq 1,5% hasta 23.448,50 y el Dow 0,4% hasta 47.916,42. Los índices oscilaron al principio y después subieron empujados por fabricantes de chips y Nvidia. Viene después de una sesión en la que el S&P 500 había entrado en zona de corrección.",
+      "afecta": ["S&P 500", "Nasdaq", "Nvidia", "Semiconductores"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "El Nasdaq volvió a terreno positivo en el año, según AP.",
+      "fuentes": [
+        { "nombre": "AP / Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html" },
+        { "nombre": "Market Index", "url": "https://www.marketindex.com.au/news/morning-wrap-asx-200-futures-flat-chipmakers-lift-s-and-p-500-woolies-outage" }
+      ]
+    },
+    {
+      "titulo": "Apple firma un acuerdo de US$ 8.500 millones con Micron por memoria hecha en EE.UU.",
+      "resumen": "Apple le comprará a Micron memoria especial para sus módems 5G propios, fabricada en la planta de Manassas, Virginia, desde 2028. Micron invertirá más de US$ 1.000 millones para ampliar esa planta. Apple dijo que lo paga con reintegros de aranceles.",
+      "afecta": ["Micron", "Apple", "Semiconductores"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Micron subió alrededor de 8% en el día; Apple bajó levemente.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html" },
+        { "nombre": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/" }
+      ]
+    },
+    {
+      "titulo": "Pekín dice que Trump le ofreció a Xi exportar más chips a China",
+      "resumen": "Según la cancillería china, Trump le dijo a Xi en la cumbre del G20 en Miami que EE.UU. está dispuesto a exportar más chips de cómputo. El comunicado no aclara si se trata de chips ya aprobados o de aflojar las restricciones a chips de IA avanzados, y la Casa Blanca no lo confirmó. Días antes, un grupo de senadores de ambos partidos había pedido revocar licencias de exportación de Nvidia a China.",
+      "afecta": ["Nvidia", "Semiconductores"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "Nvidia subía 1,68% a media mañana y el sector de chips cerró en alza.",
+      "fuentes": [
+        { "nombre": "Washington Times", "url": "https://www.washingtontimes.com/news/2026/dec/16/us-willing-export-chips-china-beijing-says-trump-xi-meeting/" },
+        { "nombre": "Forbes", "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/" }
+      ]
+    },
+    {
+      "titulo": "Ventas minoristas de noviembre planas, pero firmes sin nafta ni autos",
+      "resumen": "Las ventas minoristas quedaron sin cambios en US$ 748.700 millones, en línea con lo esperado. Sin estaciones de servicio subieron 0,5% y sin nafta ni autos 0,7%. La baja de la nafta pesó sobre el total.",
+      "afecta": ["Consumo", "Bonos del Tesoro"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Según Market Index, el dato mantuvo firmes las apuestas a una suba de tasas.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november" }
+      ]
+    },
+    {
+      "titulo": "El petróleo sube casi 3% por baja de inventarios y ataques a buques",
+      "resumen": "El WTI cerró en US$ 78,34 (+2,97%) y el Brent en US$ 86,18 (+3,62%), tras una baja sorpresiva de inventarios de crudo en EE.UU. y ataques a petroleros en Medio Oriente.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Materias primas",
+      "volatilidad": false,
+      "impacto": "Las aerolíneas cayeron por la suba del petróleo, según AP.",
+      "fuentes": [
+        { "nombre": "Reuters / Yahoo Finance", "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html" },
+        { "nombre": "Investrade", "url": "https://investrade.com/market-review-december-16-2026/" }
+      ]
+    },
+    {
+      "titulo": "El mercado sigue apostando a otra suba de tasas de la Fed en enero",
+      "resumen": "La Fed de Kevin Warsh subió la tasa 0,25 punto a 4%-4,25% el 9 de diciembre y sus proyecciones muestran dos subas más en 2027. Sin guía clara de Warsh, el mercado debate si habrá otra suba el 27 de enero.",
+      "afecta": ["Financiero", "Bonos del Tesoro"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "Una nota de hace unos días estimaba en 64,8% la probabilidad de suba en enero; la falta de guía mantiene alta la volatilidad de las tasas, según Truist.",
+      "fuentes": [
+        { "nombre": "Reserva Federal", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/hike-priced-clarity-isnt-why-152129419.html" }
+      ]
+    },
+    {
+      "titulo": "Micron presenta resultados este jueves",
+      "resumen": "Micron publica su primer trimestre fiscal 2027 el 17 de diciembre. Los analistas esperan ingresos de unos US$ 61.830 millones, y las opciones descuentan un movimiento de alrededor de 8%.",
+      "afecta": ["Micron", "Semiconductores"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "Las opciones de Micron reflejan que el mercado espera un movimiento grande tras los resultados.",
+      "fuentes": [
+        { "nombre": "Motley Fool / Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/micron-lands-8-5-billion-145704858.html" },
+        { "nombre": "Mitrade", "url": "https://mitrade.com/au/insights/stock-analysis/us-stocks/beincrypto-MU-202612171122" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Petróleo WTI del 16/12: Reuters e Investrade dan un cierre de US$ 78,34 (+2,97%); Investing.com, Trading Economics y Macrotrends muestran entre US$ 75,9 y 76,3 (posiblemente precios intradía u otro contrato).",
+    "Bono a 10 años: AP dice que los rendimientos del Tesoro subieron el 16/12; otro reporte del mercado dice que el 10 años bajó 2 puntos básicos a 4,84% (y que el DXY cedió 0,19% a 105,72). Por eso se dejaron sin dato.",
+    "Las versiones sindicadas del informe de AP no coinciden en qué cifras son semanales y cuáles anuales."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "positivo", "porque": "Acuerdo Apple-Micron y la versión de Pekín sobre más exportaciones de chips a China." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "El Nasdaq subió 1,5% con las acciones ligadas a la IA a la cabeza." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El petróleo subió casi 3% por baja de inventarios y ataques a buques." },
+    { "sector": "Transporte", "tono": "negativo", "porque": "Las aerolíneas cayeron por el aumento del petróleo." },
+    { "sector": "Consumo", "tono": "mixto", "porque": "Ventas minoristas planas en total pero firmes sin nafta ni autos." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "Las apuestas a otra suba de tasas en enero siguen firmes." }
+  ],
+  "riesgoHoy": "Semiconductores quedan expuestos a los resultados de Micron y a la falta de confirmación de la Casa Blanca sobre los chips para China, con el testimonio de Lutnick en el Congreso el jueves. Transporte sigue sensible al precio del petróleo.",
+  "proximos": [
+    "Jueves 17/12: resultados de Micron (primer trimestre fiscal 2027).",
+    "Jueves 17/12: testimonio del secretario de Comercio Howard Lutnick en el Congreso sobre exportaciones de chips de Nvidia.",
+    "27/1/2027: próxima decisión de tasas de la Fed."
+  ]
+}
