@@ -1,0 +1,153 @@
+{
+  "id": "2026-12-19-1045",
+  "fecha": "2026-12-19",
+  "hora": "10:45",
+  "momento": "apertura",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "Wall Street cerró el viernes 18 en alza por tercer día seguido: el S&P 500 subió 1,5% (7.301,33), el Dow 1,2% y el Nasdaq 1,9%, con los 11 sectores del S&P en verde.",
+    "Micron cayó cerca de 6% pese a resultados récord, porque su pronóstico para el próximo trimestre implica un crecimiento de solo 7% y mencionó controles de exportación y debilidad en China.",
+    "Nike bajó tras no alcanzar lo esperado en ingresos y mostrar una caída fuerte de ventas en China.",
+    "Anthropic subió cerca de 12,8% antes de entrar al Nasdaq-100 el 21 de diciembre, en un día de vencimiento trimestral de opciones (\"cuádruple brujería\") con mucho volumen.",
+    "El bono a 10 años terminó en 4,98% mientras Beth Hammack, de la Fed de Cleveland, dijo que harán falta algunas subas de tasas más en 2027."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.301,33", "cambio": "+1,5%", "cambioPct": 1.5 },
+    { "nombre": "Dow Jones", "valor": "49.574,63", "cambio": "+1,2%", "cambioPct": 1.2 },
+    { "nombre": "Nasdaq", "valor": "24.888,18", "cambio": "+1,9%", "cambioPct": 1.9 },
+    { "nombre": "Bono 10 años", "valor": "4,98%", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "80,73", "cambio": "-0,2%", "cambioPct": -0.2 },
+    { "nombre": "Dólar (DXY)", "valor": "106,27", "cambio": "+0,2%", "cambioPct": 0.2 }
+  ],
+  "noticias": [
+    {
+      "titulo": "Tercer día de subas en Wall Street, el mejor tramo de tres días desde abril del año pasado",
+      "resumen": "El S&P 500 ganó 104,73 puntos (1,5%) hasta 7.301,33, el Dow 600,84 puntos (1,2%) hasta 49.574,63 y el Nasdaq 468 puntos (1,9%) hasta 24.888,18. Las grandes tecnológicas y los bancos compensaron la caída de Micron. El S&P quedó a 6,6% de su récord, después de haber estado casi 12% abajo a principios de semana.",
+      "afecta": ["S&P 500", "Nasdaq", "Dow Jones", "Tecnología", "Financiero"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Los 11 sectores del S&P 500 cerraron en verde y el índice recuperó buena parte de la corrección de la semana.",
+      "fuentes": [
+        { "nombre": "AP (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html" },
+        { "nombre": "Reuters (vía Business Recorder)", "url": "https://www.brecorder.com/news/40454311/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact" }
+      ]
+    },
+    {
+      "titulo": "Micron cae pese a resultados récord por un pronóstico más flojo",
+      "resumen": "Micron presentó ingresos récord de US$ 63.600 millones en su primer trimestre fiscal, pero proyectó US$ 68.000 millones para el siguiente, apenas 7% más. También advirtió sobre controles de exportación de EE.UU., debilidad en China y reglas más estrictas para centros de datos. La acción llegó a caer más de 11% en el día y cerró alrededor de 6% abajo, en US$ 806,37.",
+      "afecta": ["Micron", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": true,
+      "impacto": "Frenó la suba de los chips después de que el índice del sector había saltado 15,2% en las dos sesiones anteriores.",
+      "fuentes": [
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552" },
+        { "nombre": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/" }
+      ]
+    },
+    {
+      "titulo": "Controles de exportación y China pesan en el pronóstico de Micron",
+      "resumen": "Micron mencionó los controles de exportación de chips de EE.UU. y la debilidad en China entre los factores que limitan su crecimiento. Además, un reporte indicó que grandes tecnológicas chinas buscan recortar contratos de memoria.",
+      "afecta": ["Micron", "Semiconductores"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "Las fuentes lo señalan como parte de la razón por la que cayó la acción y el sector de memorias.",
+      "fuentes": [
+        { "nombre": "Reuters (vía Investing.com)", "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552" },
+        { "nombre": "VLSI Daily Silicon", "url": "https://www.vlsi.kr/en/daily-silicon-2026-12-19-en/" }
+      ]
+    },
+    {
+      "titulo": "Nike baja por ingresos debajo de lo esperado y caída en China",
+      "resumen": "Nike no alcanzó las estimaciones de ingresos de su segundo trimestre fiscal y mostró una baja fuerte en ventas en China. La acción cayó en la sesión del viernes.",
+      "afecta": ["Nike", "Consumo"],
+      "tono": "negativo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Resultados",
+      "volatilidad": false,
+      "impacto": "La acción cayó entre 4,7% y 5,3% según los reportes del día, aunque el consumo discrecional en general subió.",
+      "fuentes": [
+        { "nombre": "Reuters (vía WHBL)", "url": "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/" }
+      ]
+    },
+    {
+      "titulo": "Anthropic sube fuerte antes de entrar al Nasdaq-100",
+      "resumen": "Las acciones de Anthropic subieron cerca de 12,8% antes de su ingreso acelerado al Nasdaq-100, que rige desde el 21 de diciembre. Los fondos que siguen al índice tienen que comprar la acción.",
+      "afecta": ["Anthropic", "Software", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Fue una de las subas más grandes del día dentro de las tecnológicas.",
+      "fuentes": [
+        { "nombre": "The Wall Street Republic", "url": "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq" }
+      ]
+    },
+    {
+      "titulo": "Hammack (Fed de Cleveland): harán falta más subas de tasas en 2027",
+      "resumen": "Beth Hammack dijo que la Fed tendrá que subir las tasas \"algunas veces más\" en 2027. La Fed ya subió un cuarto de punto el 9 de diciembre, a 4,00%-4,25%, y la mayoría de sus miembros proyecta dos o tres subas más el año que viene.",
+      "afecta": ["Financiero", "Inmobiliario", "Bonos"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": false,
+      "impacto": "El bono a 10 años terminó la semana cerca de 4,98%, con el de 2 años en 4,81%.",
+      "fuentes": [
+        { "nombre": "FXStreet", "url": "https://www.fxstreet.com/news/feds-hammack-will-need-to-raise-rates-few-more-times-in-2027-202612171243" },
+        { "nombre": "Advisor Perspectives", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026" }
+      ]
+    },
+    {
+      "titulo": "Vencimiento trimestral de opciones con volumen récord",
+      "resumen": "El viernes coincidieron los vencimientos de opciones y futuros sobre índices y acciones (la llamada \"cuádruple brujería\"). Según las fuentes, el monto en juego fue de unos US$ 8,3 billones, y suele generar movimientos bruscos en el día.",
+      "afecta": ["S&P 500", "Nasdaq"],
+      "tono": "neutral",
+      "importancia": "baja",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Coincidió con oscilaciones fuertes en tecnológicas durante la semana.",
+      "fuentes": [
+        { "nombre": "Schaeffer's Investment Research", "url": "https://www.schaeffersresearch.com/content/news/2026/12/18/quadruple-witching-week-marked-by-sharp-tech-swings" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Caída de Micron: Yahoo Finance y Motley Fool dan cierre de US$ 806,37 (-6,2%); reportes de Reuters del mismo día hablaron de -8,3% y -10,6%, y otro ítem atribuido a Reuters del 19/12 dice que cerró en récord con +7%.",
+    "Nike: los reportes de Reuters del viernes dan bajas de 4,7% a 5,3%; otro ítem del 19/12 dice que cerró -10,5%.",
+    "S&P 500: AP da 7.301,33 y lo ubica 6,6% debajo del récord; otra fuente habla de cierre récord en 7.304,71.",
+    "Índice de chips: un titular de Reuters habla de una baja de 3,2%; VLSI dice que el SOX cerró +0,14%.",
+    "Petróleo WTI: TheStreet dio primero -0,6% a US$ 80,41 y luego -0,2% a US$ 80,73."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "mixto", "porque": "Micron cayó por su pronóstico y menciones a controles de exportación, después de dos días de subas fuertes del sector." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Las grandes tecnológicas sostuvieron la suba del Nasdaq." },
+    { "sector": "Software", "tono": "positivo", "porque": "Anthropic subió cerca de 12,8% antes de entrar al Nasdaq-100." },
+    { "sector": "Financiero", "tono": "positivo", "porque": "Los bancos ayudaron a compensar la caída de Micron." },
+    { "sector": "Consumo", "tono": "mixto", "porque": "El consumo discrecional subió en general, pero Nike cayó por sus ventas en China." }
+  ],
+  "riesgoHoy": "Las fuentes marcan riesgo en memorias y chips expuestos a China y a los controles de exportación, y en los activos sensibles a tasas, con el bono a 10 años cerca de 5% y la Fed hablando de más subas.",
+  "proximos": [
+    "21 de diciembre: Anthropic entra al Nasdaq-100.",
+    "Semana corta por Navidad: el mercado cierra el viernes 25 de diciembre."
+  ]
+}
