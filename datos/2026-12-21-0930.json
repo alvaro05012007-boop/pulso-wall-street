@@ -1,0 +1,173 @@
+{
+  "id": "2026-12-21-0930",
+  "fecha": "2026-12-21",
+  "hora": "09:30",
+  "momento": "apertura",
+  "tonoGeneral": "mixto",
+  "enSegundos": [
+    "Los futuros de Wall Street suben levemente (S&P 500 cerca de +0,5% y Nasdaq 100 cerca de +0,6%) al arrancar una semana corta por Navidad: el jueves cierra temprano y el viernes no hay operaciones.",
+    "Viene de un rally de tres días: el viernes el S&P 500 subió 1,5%, el Dow 1,2% y el Nasdaq 1,9%; en la semana el Nasdaq ganó alrededor de 5%.",
+    "Hoy la Cámara de Representantes vota cinco proyectos para endurecer los controles de exportación de chips de IA a China, que ya pasaron el Senado; necesitan dos tercios.",
+    "La Fed sigue en modo duro: John Williams dijo que hacen falta tasas 'algo más altas' porque la demanda por la IA empuja la inflación, y el bono a 10 años ronda el 4,98%.",
+    "El petróleo Brent está cerca de US$90 por ataques a petroleros en Medio Oriente, y el miércoles se conocen la inflación PCE de noviembre y el PIB del tercer trimestre."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.301,33", "cambio": "+1,5%", "cambioPct": 1.5 },
+    { "nombre": "Dow Jones", "valor": "49.574,63", "cambio": "+1,2%", "cambioPct": 1.2 },
+    { "nombre": "Nasdaq", "valor": "24.888,18", "cambio": "+1,92%", "cambioPct": 1.92 },
+    { "nombre": "Bono 10 años", "valor": "4,98%", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "80,72", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Futuros en suba al empezar la semana corta de Navidad",
+      "resumen": "Los futuros del S&P 500 suben cerca de 0,5% y los del Nasdaq 100 entre 0,6% y 0,7%, extendiendo el rally de tres sesiones de la semana pasada. La bolsa opera normal hoy, cierra temprano el jueves 24 y no abre el viernes 25; los estrategas esperan poco volumen, lo que puede agrandar los movimientos.",
+      "afecta": ["Mercado en general", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Los futuros marcan una apertura en alza, con la tecnología a la cabeza.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html" }
+      ]
+    },
+    {
+      "titulo": "Wall Street cerró el viernes con su tercera suba seguida",
+      "resumen": "El viernes 18 el S&P 500 subió 1,5% a 7.301,33, el Dow 1,2% a 49.574,63 y el Nasdaq 1,9% a 24.888,18, saliendo de la zona de corrección. Fue un día de vencimiento de opciones récord y rebalanceo de índices, con cerca del 92% de las acciones del S&P 500 en alza.",
+      "afecta": ["Mercado en general", "Tecnología", "Semiconductores"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "En la semana el Nasdaq ganó alrededor de 5%, el S&P 500 más de 3% y el Dow más de 1%; el índice de volatilidad VIX bajó a cerca de 17,4.",
+      "fuentes": [
+        { "nombre": "La Nación (AP)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/" },
+        { "nombre": "The Star (Xinhua)", "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session" }
+      ]
+    },
+    {
+      "titulo": "La Cámara vota hoy controles de exportación de chips de IA",
+      "resumen": "El Senado aprobó por consentimiento unánime un paquete para limitar el acceso de China y otros países a chips avanzados de IA; hoy la Cámara de Representantes lo vota por una vía rápida que exige dos tercios. Uno de los proyectos obligaría a pedir licencia para exportar esos chips y avisar al Congreso 15 días antes.",
+      "afecta": ["Semiconductores", "Nvidia"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "Según las fuentes, el paquete pone en riesgo nuevas ventas de chips a China más que los pronósticos actuales de Nvidia, que ya excluyen ese mercado.",
+      "fuentes": [
+        { "nombre": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/house-vote-post-nvidia-chip-100002032.html" },
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html" }
+      ]
+    },
+    {
+      "titulo": "Williams (Fed de Nueva York) pide tasas 'algo más altas' por la IA",
+      "resumen": "John Williams dijo en CNBC que la demanda impulsada por el gasto en IA está alimentando la inflación y que eso implica tasas algo más altas para equilibrar oferta y demanda. La Fed ya subió su tasa a 4,00%-4,25% el 9 de diciembre, su segunda suba del año.",
+      "afecta": ["Financiero", "Tecnología", "Inmobiliario"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "interpretacion",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Los bonos se vendieron en la semana y el rendimiento a 10 años quedó cerca de 4,98%.",
+      "fuentes": [
+        { "nombre": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/830391" },
+        { "nombre": "InvestingLive", "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/" }
+      ]
+    },
+    {
+      "titulo": "Brent cerca de US$90 por ataques en Medio Oriente",
+      "resumen": "El Brent opera entre US$89 y US$90,5 y el WTI cerca de US$81, tras ataques iraníes a petroleros y ataques hutíes reportados contra infraestructura saudí. La semana pasada el Brent subió alrededor de 6% y el WTI más de 5%.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El temor a cortes de suministro sostiene el precio, aunque algunas fuentes mencionan el exceso de oferta global como freno.",
+      "fuentes": [
+        { "nombre": "Arbiterz", "url": "https://arbiterz.com/oil-prices-today-brent-trades-at-89-93-wti-at-80-72" },
+        { "nombre": "Dynamite News", "url": "https://www.dynamitenews.com/business/petrol-diesel-price-today-city-wise-rates-2" }
+      ]
+    },
+    {
+      "titulo": "Anthropic debuta hoy en el Nasdaq-100 y baja antes de la apertura",
+      "resumen": "Anthropic reemplaza a CoreWeave en el Nasdaq-100 por la regla de entrada rápida. Sus acciones caían cerca de 2% antes de la apertura por toma de ganancias tras seis subas seguidas, y porque hasta 303 millones de acciones quedaron habilitadas para venderse.",
+      "afecta": ["Tecnología", "Software", "Anthropic", "CoreWeave"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "JPMorgan estima compras de fondos indexados por hasta US$18.700 millones, aunque Reuters señala que esa demanda suele estar ya descontada.",
+      "fuentes": [
+        { "nombre": "Reuters (Investing.com)", "url": "https://www.investing.com/news/stock-market-news/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-indexdriven-support-put-to-test-5097762" },
+        { "nombre": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64330641/whats-going-on-with-anthropic-stock-monday" }
+      ]
+    },
+    {
+      "titulo": "Oracle sube tras explicar cómo financia su expansión en IA",
+      "resumen": "Oracle dijo que acuerdos con clientes y proveedores le permiten diferir unos US$110.000 millones de costos de centros de datos y que su expansión está financiada hasta el año fiscal 2030. La acción había caído fuerte en 2026 por dudas sobre la deuda del gasto en IA.",
+      "afecta": ["Software", "Oracle", "Tecnología"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción subió con fuerza tras el anuncio y ayudó a reactivar el rally de las acciones ligadas a la IA.",
+      "fuentes": [
+        { "nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-jumps-5-larry-140336841.html" },
+        { "nombre": "Stock Analysis", "url": "https://stockanalysis.com/news/oracle-shares-jump-ai-funding-plan/" }
+      ]
+    },
+    {
+      "titulo": "Esta semana: inflación PCE y PIB del tercer trimestre",
+      "resumen": "El índice de precios PCE de noviembre, el preferido de la Fed, y la tercera estimación del PIB del tercer trimestre se publican esta semana, en principio el miércoles 23 a las 8:30 de Nueva York.",
+      "afecta": ["Mercado en general", "Financiero"],
+      "tono": "neutral",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "Las fuentes lo marcan como el dato clave de la semana para las expectativas de tasas.",
+      "fuentes": [
+        { "nombre": "BBN Times", "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-1-53-to-7-372-as-the-ai-rebound-lifts-wall-street-what-to-expect-before-pce-inflation-and-the-christmas-week" },
+        { "nombre": "TradingView (Seeking Alpha)", "url": "https://www.tradingview.com/news/seekingalpha:05d550dda094b:0-stock-futures-inch-higher-as-holiday-shortened-week-begins/" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Bono a 10 años del viernes: una fuente dice que saltó 10 puntos básicos hasta 4,98%; otra dice que bajó 0,01 punto a 4,98% según la curva oficial del Tesoro; una tercera lo da en 4,874%.",
+    "Dólar: una fuente da el WSJ Dollar Index en 100,65 y otras el DXY en 106,3-106,44; por eso queda sin dato.",
+    "Fecha del PCE y del PIB: la mayoría dice miércoles 23 de diciembre, otra fuente dice jueves 24.",
+    "Caída de Anthropic antes de la apertura: Reuters dice cerca de 2%, Benzinga 1,82% e Invezz cerca de 3%."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "mixto", "porque": "Vienen de una semana fuerte, pero hoy la Cámara vota controles de exportación de chips a China." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "El rebote de las acciones de IA lidera los futuros y el rally de la semana pasada." },
+    { "sector": "Software", "tono": "mixto", "porque": "Oracle sube por su plan de financiamiento, mientras Anthropic baja en su debut en el Nasdaq-100." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El Brent ronda US$90 por ataques a petroleros e infraestructura en Medio Oriente." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "La Fed insinúa más subas de tasas y el bono a 10 años está cerca de 5%." },
+    { "sector": "Transporte", "tono": "negativo", "porque": "El petróleo caro sube los costos de combustible." }
+  ],
+  "riesgoHoy": "Los semiconductores son lo más expuesto hoy por la votación de controles de exportación a China; además, el poco volumen de la semana festiva puede agrandar cualquier movimiento, y el petróleo cerca de US$90 junto con una Fed dura presionan a tasas y bonos.",
+  "proximos": [
+    "Lunes 21: votación en la Cámara de Representantes de los proyectos de control de exportación de chips",
+    "Miércoles 23 (8:30 NY): inflación PCE de noviembre y tercera estimación del PIB del 3er trimestre (una fuente dice jueves 24)",
+    "Jueves 24: la bolsa cierra temprano por Nochebuena",
+    "Viernes 25: mercados cerrados por Navidad"
+  ]
+}
