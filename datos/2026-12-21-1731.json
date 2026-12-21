@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-21-1731",
+  "fecha": "2026-12-21",
+  "hora": "17:31",
+  "momento": "cierre",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "Wall Street cerró el lunes en alza por cuarta rueda seguida: el S&P 500 subió 0,7% a 7.349 puntos y el Nasdaq 0,5%, la racha ganadora más larga desde octubre.",
+    "General Motors fue la que más subió del S&P 500 (+7,4%) en su primer día dentro del Nasdaq-100; Anthropic también entró al índice hoy.",
+    "El bono del Tesoro a 10 años sigue alrededor del 5%, y el mercado descuenta otra suba de tasas de la Fed en enero (cerca de 84% según CME FedWatch).",
+    "El petróleo sigue caro (Brent cerca de US$90) por los ataques a buques en el Golfo Pérsico, y los fabricantes de equipos para chips bajaron por el proyecto de ley que endurece las exportaciones de chips de IA a China.",
+    "La semana es corta por Navidad: el miércoles salen la inflación PCE de noviembre y el PIB final del tercer trimestre; el jueves cierra temprano y el viernes no hay operaciones."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.349,16", "cambio": "+47,83 (+0,66%)", "cambioPct": 0.66 },
+    { "nombre": "Dow Jones", "valor": "49.799,83", "cambio": "+225 (+0,45%)", "cambioPct": 0.45 },
+    { "nombre": "Nasdaq", "valor": "25.017,28", "cambio": "+129,10 (+0,52%)", "cambioPct": 0.52 },
+    { "nombre": "Bono 10 años", "valor": "5,01%", "cambio": "+0,03 pts (desde 4,98%)", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "81,98", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "106,14", "cambio": "-0,28%", "cambioPct": -0.28 }
+  ],
+  "noticias": [
+    {
+      "titulo": "Cuarta suba seguida en Wall Street, la racha más larga desde octubre",
+      "resumen": "El S&P 500 ganó 0,7% y cerró en 7.349,16 puntos; el Dow subió 225 puntos (0,5%) y el Nasdaq 0,5%. El índice todavía está por debajo de su récord de octubre, aunque achicó la distancia después de la caída de semanas anteriores.",
+      "afecta": ["Tecnología", "Mercado en general"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "Las tecnológicas siguieron liderando la suba que viene desde la semana pasada (Nasdaq +5,5% en la semana previa).",
+      "fuentes": [
+        { "nombre": "AP (Local10)", "url": "https://www.local10.com/business/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/" },
+        { "nombre": "AP (Seattle Times)", "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-21-2026/" }
+      ]
+    },
+    {
+      "titulo": "El bono a 10 años sigue en 5% y el mercado espera otra suba de tasas en enero",
+      "resumen": "El rendimiento del Tesoro a 10 años pasó de 4,98% a cerca de 5,01%. John Williams (Fed de Nueva York) dijo el viernes que las presiones inflacionarias apuntan a una política más restrictiva, y CME FedWatch muestra cerca de 84% de probabilidad de una suba de un cuarto de punto en enero.",
+      "afecta": ["Financiero", "Inmobiliario", "Servicios públicos"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Fed y tasas",
+      "volatilidad": true,
+      "impacto": "Las tasas altas sostienen al dólar, que es la moneda de mejor desempeño del G10 en diciembre según MUFG, y presionan al oro.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" },
+        { "nombre": "FXStreet", "url": "https://www.fxstreet.com/analysis/us-dollar-may-need-more-than-fed-hikes-for-another-sustained-rally-202612211716" }
+      ]
+    },
+    {
+      "titulo": "Ley para endurecer la exportación de chips de IA a China golpea a los fabricantes de equipos",
+      "resumen": "Según aktiencheck, el Senado aprobó el domingo un paquete que endurece los controles de exportación de chips de IA a China, y la Cámara de Representantes iba a tratarlo hoy por vía rápida. Antes de la apertura bajaban Lam Research (-1,8%), KLA (-1,6%) y Applied Materials (-1,4%).",
+      "afecta": ["Semiconductores", "Lam Research", "KLA", "Applied Materials"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": false,
+      "impacto": "Las acciones de equipos para chips bajaron antes de la apertura; no encontramos confirmación del resultado de la votación en la Cámara.",
+      "fuentes": [
+        { "nombre": "aktiencheck", "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026" },
+        { "nombre": "Kitco", "url": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" }
+      ]
+    },
+    {
+      "titulo": "Petróleo caro por ataques a buques en el Golfo Pérsico",
+      "resumen": "El Brent ronda los US$90 y el WTI los US$82, tras subir cerca de 6% y más de 5% la semana pasada. Las fuentes citan ataques iraníes a petroleros, ataques hutíes contra Arabia Saudita y nuevos reportes de barcos alcanzados por proyectiles cerca del Estrecho de Ormuz.",
+      "afecta": ["Energía", "Transporte"],
+      "tono": "mixto",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "El petróleo más caro se suma a la presión sobre la inflación y los rendimientos de los bonos.",
+      "fuentes": [
+        { "nombre": "Kitco", "url": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce" },
+        { "nombre": "aktiencheck", "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026" }
+      ]
+    },
+    {
+      "titulo": "General Motors salta 7,4% al entrar al Nasdaq-100",
+      "resumen": "GM fue la acción que más subió del S&P 500, con su cuarta suba seguida, en su primer día como integrante del Nasdaq-100. Otra fuente atribuye la suba también a una inversión en una planta en Brasil.",
+      "afecta": ["General Motors", "Consumo"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "La acción cerró cerca de US$91,43.",
+      "fuentes": [
+        { "nombre": "AP (Washington Times)", "url": "https://www.washingtontimes.com/news/2026/dec/21/us-stocks-tick-higher-wall-street-heads-fourth-straight-gain/" },
+        { "nombre": "Around Prague", "url": "https://aroundprague.cz/en/news/us/why-is-gm-stock-up-today-shares-jump-7-4-to-91-43-on-brazil-plant-investment" }
+      ]
+    },
+    {
+      "titulo": "Anthropic debuta en el Nasdaq-100 tras subir 12,8% el viernes",
+      "resumen": "Anthropic entró hoy al Nasdaq-100 por la regla de ingreso rápido, en reemplazo de CoreWeave. Antes de la apertura bajaba 2,3% después de haber subido 12,8% el viernes a US$155,07.",
+      "afecta": ["Anthropic", "Software", "Tecnología"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Los fondos que replican el índice tienen que comprar la acción; analistas recuerdan que SpaceX cayó casi 7% el día que entró al índice en julio.",
+      "fuentes": [
+        { "nombre": "aktiencheck", "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026" },
+        { "nombre": "Finviz", "url": "https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule" }
+      ]
+    },
+    {
+      "titulo": "Alphabet, Vistra y Oracle, entre las que más suben por noticias de IA y energía",
+      "resumen": "Alphabet subía 3,7% antes de la apertura tras lanzar el modelo de IA Gemini Helium. Vistra ganaba 4,4% por un reporte de Bloomberg de que Amazon planea hasta 12 reactores nucleares pequeños en una de sus plantas, y Oracle subía 3,5% por un centro de datos para OpenAI en Nuevo México.",
+      "afecta": ["Alphabet", "Vistra", "Oracle", "Tecnología", "Servicios públicos"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Empresa",
+      "volatilidad": false,
+      "impacto": "Movimientos medidos antes de la apertura; no tenemos el dato del cierre de cada acción.",
+      "fuentes": [
+        { "nombre": "aktiencheck", "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026" },
+        { "nombre": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead" }
+      ]
+    },
+    {
+      "titulo": "Semana corta: el miércoles llegan la inflación PCE y el PIB",
+      "resumen": "El miércoles 23 se publican la inflación PCE de noviembre, el PIB final del tercer trimestre y los pedidos de bienes durables. Oxford Economics proyecta que la PCE general baje a 3,7% anual desde 3,8%, sin alivio en la subyacente.",
+      "afecta": ["Mercado en general", "Financiero"],
+      "tono": "neutral",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hipotesis",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "Es el último dato fuerte de inflación antes de la reunión de enero de la Fed.",
+      "fuentes": [
+        { "nombre": "Trading Economics", "url": "https://tradingeconomics.com/articles/12182026183700.htm" },
+        { "nombre": "Oxford Economics", "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "Petróleo antes de la apertura: TipRanks daba al Brent bajando 0,57% (US$89,5), mientras aktiencheck y Kitco lo mostraban en alza cerca de US$90,2-90,3; son medidas a distintas horas de la mañana."
+  ],
+  "sectores": [
+    { "sector": "Tecnología", "tono": "positivo", "porque": "Las grandes tecnológicas y las noticias de IA (Alphabet, Oracle, Meta) siguieron liderando la suba." },
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "Los fabricantes de equipos para chips bajaron por el proyecto de ley que endurece las exportaciones a China." },
+    { "sector": "Energía", "tono": "positivo", "porque": "El petróleo se mantiene caro por los ataques a buques en el Golfo Pérsico." },
+    { "sector": "Consumo", "tono": "positivo", "porque": "General Motors subió 7,4% al entrar al Nasdaq-100." },
+    { "sector": "Servicios públicos", "tono": "positivo", "porque": "Vistra subió por el reporte de reactores nucleares para Amazon." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "El bono a 10 años en 5% y la expectativa de otra suba de tasas en enero." }
+  ],
+  "riesgoHoy": "Según las noticias, lo más expuesto son los fabricantes de equipos para chips (por la ley de exportaciones a China) y los activos sensibles a tasas, con el bono a 10 años en 5% antes del dato de inflación PCE del miércoles.",
+  "proximos": [
+    "Miércoles 23/12: inflación PCE de noviembre, PIB final del 3er trimestre y pedidos de bienes durables",
+    "Jueves 24/12: Wall Street cierra temprano por Nochebuena",
+    "Viernes 25/12: mercado cerrado por Navidad",
+    "Votación en la Cámara de Representantes del proyecto de controles de exportación de chips de IA a China",
+    "Reunión de la Fed de enero (el mercado espera otra suba de un cuarto de punto)"
+  ]
+}
