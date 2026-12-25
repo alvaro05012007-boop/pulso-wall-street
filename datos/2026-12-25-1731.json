@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-25-1731",
+  "fecha": "2026-12-25",
+  "hora": "17:31",
+  "momento": "cierre",
+  "tonoGeneral": "positivo",
+  "enSegundos": [
+    "Hoy, 25 de diciembre, Wall Street está cerrado por Navidad; vuelve a operar el lunes 28.",
+    "En la víspera (jueves 24, rueda corta hasta las 13:00) el S&P 500 subió 0,7% a 7.430,93, el Dow ganó 432 puntos a 50.539,15 y el Nasdaq 0,6%; los 11 sectores del S&P cerraron en alza.",
+    "La suba vino de la extensión por seis meses de la tregua comercial entre EE.UU. y China (hasta el 10 de julio de 2027), anunciada el miércoles.",
+    "La inflación PCE de noviembre quedó en 3,8% anual y la subyacente subió a 3,4%, la más alta desde 2023, lo que refuerza las apuestas a más subas de tasas de la Fed.",
+    "Los chips siguen bajo presión: Trump tiene hasta el 1 de enero para firmar o vetar la ley que endurece las exportaciones de chips de IA a China."
+  ],
+  "indices": [
+    { "nombre": "S&P 500", "valor": "7.430,93", "cambio": "+0,71% (cierre del 24/12)", "cambioPct": 0.71 },
+    { "nombre": "Dow Jones", "valor": "50.539,15", "cambio": "+432,69 (+0,86%, cierre del 24/12)", "cambioPct": 0.86 },
+    { "nombre": "Nasdaq", "valor": "25.187,15", "cambio": "+0,63% (cierre del 24/12)", "cambioPct": 0.63 },
+    { "nombre": "Bono 10 años", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Petróleo WTI", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null },
+    { "nombre": "Dólar (DXY)", "valor": "sin dato", "cambio": "sin dato", "cambioPct": null }
+  ],
+  "noticias": [
+    {
+      "titulo": "Wall Street cerró en alza la víspera de Navidad y hoy no opera",
+      "resumen": "En la rueda corta del jueves 24 el S&P 500 subió 0,71% a 7.430,93, el Dow 432,69 puntos a 50.539,15 y el Nasdaq 0,63% a 25.187,15. Casi nueve de cada diez acciones del S&P subieron y los 11 sectores terminaron en positivo. Hoy el mercado está cerrado y reabre el lunes 28.",
+      "afecta": ["Mercado en general"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Otro",
+      "volatilidad": false,
+      "impacto": "En la semana el S&P 500 ganó 1,78%, el Dow 1,95% y el Nasdaq 1,2%; el S&P sigue casi 5% debajo de su récord del 6 de octubre.",
+      "fuentes": [
+        { "nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" },
+        { "nombre": "Premarket Daily", "url": "https://premarketdaily.com/2026/12/25/sp-500-rally-leans-on-7378-as-trump-readies-china-chip-curbs/" }
+      ]
+    },
+    {
+      "titulo": "EE.UU. y China extienden seis meses la tregua comercial",
+      "resumen": "El secretario del Tesoro Scott Bessent y el representante comercial Jamieson Greer anunciaron el miércoles 23 que la tregua comercial se extiende del 10 de enero al 10 de julio de 2027. Pekín confirmó la extensión.",
+      "afecta": ["Industria", "Tecnología", "Consumo"],
+      "tono": "positivo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Geopolítica",
+      "volatilidad": true,
+      "impacto": "Las fuentes la señalan como el motor de las subas del miércoles y del jueves en Wall Street.",
+      "fuentes": [
+        { "nombre": "Newsquawk", "url": "https://www.newsquawk.com/headlines/us-treasury-secretary-bessent-says-us-and-china-have-agreed-to-a-six-month-extension-of-the-busan-agreement-to-july-10th-2027" },
+        { "nombre": "SCMP", "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce" }
+      ]
+    },
+    {
+      "titulo": "La inflación PCE subyacente sube a 3,4%, la más alta desde 2023",
+      "resumen": "El índice PCE de noviembre, el que más mira la Fed, subió 0,1% en el mes y 3,8% anual (venía de 3,9%). La medida subyacente, sin alimentos ni energía, pasó de 3,3% a 3,4% anual, un poco arriba de lo esperado (3,3%), y hubo revisiones al alza de septiembre y octubre.",
+      "afecta": ["Financiero", "Inmobiliario", "Mercado en general"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Inflación",
+      "volatilidad": true,
+      "impacto": "Según las fuentes, el dato reforzó las apuestas a más subas de tasas de la Fed el año que viene.",
+      "fuentes": [
+        { "nombre": "Fox Business", "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report.amp" },
+        { "nombre": "Stock Analysis", "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/" }
+      ]
+    },
+    {
+      "titulo": "El PIB del tercer trimestre se confirma en 4,3% anual",
+      "resumen": "La tercera y última estimación del PIB del tercer trimestre, publicada el 23 de diciembre, mostró un crecimiento de 4,3% anualizado, igual a la estimación previa y a lo esperado. Es el mayor ritmo de crecimiento en años.",
+      "afecta": ["Consumo", "Mercado en general"],
+      "tono": "positivo",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "PIB",
+      "volatilidad": false,
+      "impacto": "No hubo sorpresa: el dato coincidió con lo que esperaba el mercado.",
+      "fuentes": [
+        { "nombre": "BabyPips", "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp" }
+      ]
+    },
+    {
+      "titulo": "Trump tiene hasta el 1 de enero para decidir sobre la ley de exportación de chips",
+      "resumen": "El Congreso aprobó por unanimidad la Export Controls Modernization Act, que crea dos niveles de chips restringidos (incluye los Blackwell y los H200 de Nvidia) y prohíbe la 'destilación' de modelos de IA estadounidenses. Trump dijo 'ya veremos' y mostró reparos porque podría bajar las acciones de chips. Si no actúa antes del 1 de enero, la ley entra en vigor sin su firma.",
+      "afecta": ["Semiconductores", "Nvidia", "AMD"],
+      "tono": "negativo",
+      "importancia": "alta",
+      "urgencia": "alta",
+      "tipo": "hecho",
+      "categoria": "Regulación y restricciones",
+      "volatilidad": true,
+      "impacto": "China amenazó con represalias, incluso con restringir tierras raras; el jueves el índice de semiconductores terminó en baja y Intel, Micron y AMD cayeron más de 1%.",
+      "fuentes": [
+        { "nombre": "OPB (NPR)", "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/" },
+        { "nombre": "ABC7", "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/" }
+      ]
+    },
+    {
+      "titulo": "Los chips rebotaron el miércoles tras la caída del martes",
+      "resumen": "El martes 22 los semiconductores cayeron fuerte (el índice SOX -4,57%) por la ley de exportaciones y una baja de calificación de Nvidia, y se cortó la racha de cuatro subas. El miércoles 23 Nvidia subió alrededor de 4% y el Nasdaq ganó 1,1%; el jueves Nvidia sumó otro 0,7%.",
+      "afecta": ["Semiconductores", "Nvidia"],
+      "tono": "mixto",
+      "importancia": "media",
+      "urgencia": "normal",
+      "tipo": "hecho",
+      "categoria": "Sector",
+      "volatilidad": false,
+      "impacto": "Teradyne (-8,35%), KLA (-5,88%) y AMD (-5,80%) estuvieron entre las más golpeadas el martes.",
+      "fuentes": [
+        { "nombre": "TechFlow", "url": "https://techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57" },
+        { "nombre": "AP (Times Free Press)", "url": "https://www.timesfreepress.com/news/2026/dec/23/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/" }
+      ]
+    }
+  ],
+  "contradicciones": [
+    "El cierre del S&P 500 del 24/12 figura como 7.430,93 en la mayoría de las fuentes, pero algunas dan 7.431,08 o 7.431,10.",
+    "TechFlow fecha el 23/12 una caída del Nasdaq de 1,08% y del SOX de 4,57%; AP (ABC News) dice que el miércoles 23 las bolsas subieron y el Nasdaq ganó 1,1%. La caída parece corresponder al martes 22.",
+    "Premarket Daily titula que Trump 'se prepara' para las restricciones a chips; ABC dice que Trump no se comprometió a firmar la ley."
+  ],
+  "sectores": [
+    { "sector": "Semiconductores", "tono": "negativo", "porque": "La ley de exportaciones de chips a China sigue pendiente y el sector terminó en baja el jueves." },
+    { "sector": "Tecnología", "tono": "positivo", "porque": "El Nasdaq subió el miércoles y el jueves tras la extensión de la tregua con China." },
+    { "sector": "Industria", "tono": "positivo", "porque": "La tregua comercial con China se extendió seis meses." },
+    { "sector": "Financiero", "tono": "mixto", "porque": "La inflación subyacente más alta refuerza las apuestas a más subas de tasas." }
+  ],
+  "riesgoHoy": "Con el mercado cerrado, el riesgo para la reapertura del lunes está en los semiconductores (decisión de Trump sobre la ley de chips antes del 1 de enero y posibles represalias de China) y en los sectores sensibles a tasas, por la inflación subyacente en 3,4%.",
+  "proximos": [
+    "Lunes 28/12: reabre Wall Street.",
+    "Hasta el 1/1/2027: plazo para que Trump firme o vete la ley de exportación de chips (si no actúa, entra en vigor).",
+    "Jueves 31/12: última rueda del año; viernes 1/1 mercado cerrado por Año Nuevo."
+  ]
+}
